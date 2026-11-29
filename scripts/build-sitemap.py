@@ -32,6 +32,7 @@ LOCALIZABLE_EN_PREFIXES = [
 ]
 LOCALIZABLE_EN_EXACT_PATHS = {
     "/en/",
+    "/en/about/",
     "/en/about/methodology/",
     "/en/affiliate/cloud-gpu/",
     "/en/affiliate/hardware-upgrade/",

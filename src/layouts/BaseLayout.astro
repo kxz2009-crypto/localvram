@@ -29,6 +29,7 @@ interface Props {
   publishedTime?: string;
   modifiedTime?: string;
   structuredData?: Record<string, unknown> | Record<string, unknown>[];
+  hideGlobalHeader?: boolean;
 }
 
 const {
@@ -43,7 +44,8 @@ const {
   ogType = "website",
   publishedTime,
   modifiedTime,
-  structuredData
+  structuredData,
+  hideGlobalHeader = false
 } = Astro.props as Props;
 
 const EN_SITE_URL = "https://localvram.com";
@@ -149,57 +151,166 @@ function normalizeCnStructuredData<T>(input: T): T {
   return input;
 }
 const resolvedJsonLdList = isCnBuild ? jsonLdList.map((item) => normalizeCnStructuredData(item)) : jsonLdList;
-const footerCopyByLocale: Record<string, { legalText: string; rightsText: string }> = {
+const footerCopyByLocale: Record<
+  string,
+  {
+    homeText: string;
+    aboutText: string;
+    toolsText: string;
+    modelsText: string;
+    guidesText: string;
+    blogText: string;
+    statusText: string;
+    legalText: string;
+    rightsText: string;
+  }
+> = {
   en: {
+    homeText: "Home",
+    aboutText: "About",
+    toolsText: "Tools",
+    modelsText: "Models",
+    guidesText: "Guides",
+    blogText: "Blog",
+    statusText: "Status",
     legalText: "Affiliate Disclosure & Privacy Policy",
     rightsText: "All Rights Reserved."
   },
   es: {
+    homeText: "Inicio",
+    aboutText: "Acerca de",
+    toolsText: "Herramientas",
+    modelsText: "Modelos",
+    guidesText: "Guías",
+    blogText: "Blog",
+    statusText: "Estado",
     legalText: "Divulgación de afiliados y política de privacidad",
     rightsText: "Todos los derechos reservados."
   },
   pt: {
+    homeText: "Início",
+    aboutText: "Sobre",
+    toolsText: "Ferramentas",
+    modelsText: "Modelos",
+    guidesText: "Guias",
+    blogText: "Blog",
+    statusText: "Status",
     legalText: "Divulgação de afiliados e política de privacidade",
     rightsText: "Todos os direitos reservados."
   },
   fr: {
+    homeText: "Accueil",
+    aboutText: "À propos",
+    toolsText: "Outils",
+    modelsText: "Modèles",
+    guidesText: "Guides",
+    blogText: "Blog",
+    statusText: "Statut",
     legalText: "Divulgation d'affiliation et politique de confidentialité",
     rightsText: "Tous droits réservés."
   },
   de: {
+    homeText: "Startseite",
+    aboutText: "Über uns",
+    toolsText: "Tools",
+    modelsText: "Modelle",
+    guidesText: "Guides",
+    blogText: "Blog",
+    statusText: "Status",
     legalText: "Affiliate-Hinweis und Datenschutzrichtlinie",
     rightsText: "Alle Rechte vorbehalten."
   },
   ru: {
+    homeText: "Главная",
+    aboutText: "О нас",
+    toolsText: "Инструменты",
+    modelsText: "Модели",
+    guidesText: "Гайды",
+    blogText: "Блог",
+    statusText: "Статус",
     legalText: "Раскрытие партнерских ссылок и политика конфиденциальности",
     rightsText: "Все права защищены."
   },
   ja: {
+    homeText: "ホーム",
+    aboutText: "会社概要",
+    toolsText: "ツール",
+    modelsText: "モデル",
+    guidesText: "ガイド",
+    blogText: "ブログ",
+    statusText: "ステータス",
     legalText: "アフィリエイト開示とプライバシーポリシー",
     rightsText: "全著作権所有。"
   },
   ko: {
+    homeText: "홈",
+    aboutText: "소개",
+    toolsText: "도구",
+    modelsText: "모델",
+    guidesText: "가이드",
+    blogText: "블로그",
+    statusText: "상태",
     legalText: "제휴 고지 및 개인정보처리방침",
     rightsText: "모든 권리 보유."
   },
   ar: {
+    homeText: "الرئيسية",
+    aboutText: "من نحن",
+    toolsText: "الأدوات",
+    modelsText: "النماذج",
+    guidesText: "الأدلة",
+    blogText: "المدونة",
+    statusText: "الحالة",
     legalText: "إفصاح الشراكات وسياسة الخصوصية",
     rightsText: "جميع الحقوق محفوظة."
   },
   hi: {
+    homeText: "होम",
+    aboutText: "हमारे बारे में",
+    toolsText: "टूल्स",
+    modelsText: "मॉडल",
+    guidesText: "गाइड",
+    blogText: "ब्लॉग",
+    statusText: "स्टेटस",
     legalText: "एफिलिएट प्रकटीकरण और गोपनीयता नीति",
     rightsText: "सर्वाधिकार सुरक्षित।"
   },
   id: {
+    homeText: "Beranda",
+    aboutText: "Tentang",
+    toolsText: "Alat",
+    modelsText: "Model",
+    guidesText: "Panduan",
+    blogText: "Blog",
+    statusText: "Status",
     legalText: "Pengungkapan afiliasi & kebijakan privasi",
     rightsText: "Hak cipta dilindungi."
   },
   zh: {
+    homeText: "首页",
+    aboutText: "关于我们",
+    toolsText: "工具",
+    modelsText: "模型",
+    guidesText: "指南",
+    blogText: "博客",
+    statusText: "状态",
     legalText: "联盟披露与隐私政策",
     rightsText: "保留所有权利。"
   }
 };
 const footerCopy = footerCopyByLocale[locale] || footerCopyByLocale.en;
+const isZhPage = isCnBuild || locale === "zh";
+const showZhSwitchLink = false;
+const navPrefix = isZhPage ? "" : `/${locale}`;
+const navHomeHref = navPrefix ? `${navPrefix}/` : "/";
+const navToolsHref = `${navPrefix}/tools/`;
+const navModelsHref = `${navPrefix}/models/`;
+const navGuidesHref = `${navPrefix}/guides/`;
+const navBlogHref = `${navPrefix}/blog/`;
+const navStatusHref = `${navPrefix}/status/`;
+const navAboutHref = `${navPrefix}/about/`;
+const normalizedCurrentTail = stripLocalePrefix(path);
+const isAboutPage = normalizedCurrentTail === "/about/";
 ---
 
 <!doctype html>
@@ -234,19 +345,48 @@ const footerCopy = footerCopyByLocale[locale] || footerCopyByLocale.en;
     ))}
   </head>
   <body>
+    {!hideGlobalHeader && !isZhPage && (
+      <header class="site-header">
+        <a class="brand" href={navHomeHref}>
+          <img src="/branding/logo.svg" alt="LocalVRAM" />
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="site-nav-link" href={navHomeHref}>{footerCopy.homeText}</a>
+          <a class="site-nav-link" href={navToolsHref}>{footerCopy.toolsText}</a>
+          <a class="site-nav-link" href={navModelsHref}>{footerCopy.modelsText}</a>
+          <a class="site-nav-link" href={navGuidesHref}>{footerCopy.guidesText}</a>
+          <a class="site-nav-link" href={navBlogHref}>{footerCopy.blogText}</a>
+          <a class="site-nav-link" href={navStatusHref}>{footerCopy.statusText}</a>
+          <a class="site-nav-link" href="https://agents.localvram.com/">Agents</a>
+          <a class:list={["site-nav-link", isAboutPage && "active"]} href={navAboutHref}>{footerCopy.aboutText}</a>
+        </nav>
+      </header>
+    )}
     <slot />
     <footer class="legal-footer">
-      {shouldShowLocaleSwitcher && (
+      {shouldShowLocaleSwitcher && !isZhPage && (
         <nav class="locale-switcher" aria-label="Language switcher">
           {localeSwitchLinks.map((item) => (
             <a class:list={["locale-link", item.code === locale && "active"]} href={item.href}>
               {item.label}
             </a>
           ))}
-          <a class="locale-link" href={zhSwitchHref}>ZH-CN</a>
+          {showZhSwitchLink && <a class="locale-link" href={zhSwitchHref}>ZH-CN</a>}
         </nav>
       )}
-      <a class="legal-mini-link" href="/legal/">{footerCopy.legalText}</a>
+      {isZhPage ? (
+        <a class="legal-mini-link" href="/legal/">{footerCopy.legalText}</a>
+      ) : (
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a class="legal-mini-link" href={navHomeHref}>{footerCopy.homeText}</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a class="legal-mini-link" href="https://agents.localvram.com/">Agents</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a class="legal-mini-link" href={navAboutHref}>{footerCopy.aboutText}</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a class="legal-mini-link" href="/legal/">{footerCopy.legalText}</a>
+        </nav>
+      )}
       {shouldShowCnIcp && (
         <a class="legal-mini-link" href={cnIcpUrl} target="_blank" rel="noopener noreferrer">
           {cnIcpNumber}

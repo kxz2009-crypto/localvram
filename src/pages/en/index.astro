@@ -73,6 +73,7 @@ const homeStructuredData = [
   canonicalPath="/en/"
   alternates={ROOT_ALTERNATES}
   structuredData={homeStructuredData}
+  hideGlobalHeader={true}
 >
   <header class="top-nav">
     <a class="brand" href="/en/">
@@ -84,7 +85,11 @@ const homeStructuredData = [
       {localModelLabel} | Measurement: {benchmarkModelLabel} @ {gpuTemperature} | Ollama: {ollamaVersion} | Hardware Sync:
       <span id="last-sync-local">local time loading...</span> <span id="ticker-freshness-badge"></span> (UTC {lastSyncUtc})
     </div>
-    <a class="mode-btn" href="/en/status/">Data Status</a>
+    <div class="top-nav-actions">
+      <a class="mode-btn" href="https://agents.localvram.com/">Agents</a>
+      <a class="mode-btn" href="/en/about/">About</a>
+      <a class="mode-btn" href="/en/status/">Data Status</a>
+    </div>
   </header>
 
   <main class="container">
@@ -122,6 +127,8 @@ const homeStructuredData = [
         <a class="btn" href="/en/multimodal/">Multimodal Hub</a>
         <a class="btn" href="/en/errors/">Error KB</a>
         <a class="btn" href="/en/blog/">Daily Blog</a>
+        <a class="btn" href="https://agents.localvram.com/">LocalVRAM Agents</a>
+        <a class="btn" href="/en/about/">About LocalVRAM</a>
         <a class="btn" href="/en/about/methodology/">Methodology</a>
       </div>
     </section>

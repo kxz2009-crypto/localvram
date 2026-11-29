@@ -1,0 +1,51 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import AboutPageContent from "../../../components/AboutPageContent.astro";
+
+const buildTarget = String(process.env.BUILD_TARGET || "").trim().toLowerCase();
+const isCnBuild = buildTarget === "cn";
+const siteOrigin = isCnBuild ? "https://localvram.cn" : "https://localvram.com";
+const pagePath = "/en/about/";
+const resolvedUrl = isCnBuild ? `${siteOrigin}/about/` : `${siteOrigin}${pagePath}`;
+
+const aboutStructuredData = [
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    name: "About LocalVRAM Technologies LLC",
+    description:
+      "About LocalVRAM Technologies LLC — software development, AI solutions, SaaS, automation, technical consulting, and related services.",
+    url: resolvedUrl,
+    inLanguage: isCnBuild ? "zh-CN" : "en",
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "LocalVRAM Technologies LLC",
+    alternateName: "LocalVRAM",
+    url: isCnBuild ? "https://localvram.cn/" : "https://localvram.com/en/",
+    logo: `${siteOrigin}/branding/logo.svg`,
+    email: "contact@localvram.com",
+    description:
+      "Software development, AI solutions, SaaS, automation, technical consulting, and related services.",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "30 N Gould St Ste N",
+      addressLocality: "Sheridan",
+      addressRegion: "WY",
+      postalCode: "82801",
+      addressCountry: "US",
+    },
+  },
+];
+---
+
+<BaseLayout
+  title="About | LocalVRAM Technologies LLC"
+  description="About LocalVRAM Technologies LLC — software development, AI solutions, SaaS, automation, technical consulting, and related services. Contact: contact@localvram.com."
+  locale={isCnBuild ? "zh" : "en"}
+  canonicalPath={pagePath}
+  structuredData={aboutStructuredData}
+>
+  <AboutPageContent locale={isCnBuild ? "zh" : "en"} isCnBuild={isCnBuild} />
+</BaseLayout>

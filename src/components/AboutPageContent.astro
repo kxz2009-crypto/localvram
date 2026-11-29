@@ -1,0 +1,178 @@
+---
+import type { ComLocale } from "../config/i18n";
+
+interface Props {
+  locale?: ComLocale | "zh";
+  isCnBuild?: boolean;
+}
+
+const { locale = "en", isCnBuild = false } = Astro.props as Props;
+const useRootPaths = isCnBuild || locale === "zh";
+const prefix = useRootPaths ? "" : `/${locale}`;
+const homeHref = prefix ? `${prefix}/` : "/";
+const siteDisplayUrl = isCnBuild ? "https://localvram.cn" : "https://localvram.com";
+
+const mainPages = [
+  {
+    title: "Home",
+    description: "Main LocalVRAM hub with featured RTX 3090 models, hardware sync status, and quick decision tools.",
+    href: homeHref,
+    cta: "Go to Home",
+  },
+  ...(!isCnBuild
+    ? [
+        {
+          title: "LocalVRAM Agents",
+          description:
+            "AI agent installation, independent Hermes setup, configuration, first working task, and guided handoff.",
+          href: "https://agents.localvram.com/",
+          cta: "Open agents.localvram.com",
+        },
+      ]
+    : []),
+  {
+    title: "VRAM Calculator",
+    description: "Estimate GPU memory requirements by model size, quantization, and context length.",
+    href: `${prefix}/tools/vram-calculator/`,
+    cta: "Open VRAM Calculator",
+  },
+  {
+    title: "Local vs Cloud ROI Calculator",
+    description: "Compare total cost and payback period for running local GPUs versus renting cloud instances.",
+    href: `${prefix}/tools/roi-calculator/`,
+    cta: "Open ROI Calculator",
+  },
+  {
+    title: "Model Catalog (200+)",
+    description: "Browse local LLM profiles grouped by license, parameter class, and workload scenario.",
+    href: `${prefix}/models/`,
+    cta: "Browse Models",
+  },
+  {
+    title: "Hardware & Runtime Guides",
+    description: "Verified RTX 3090 runs, Apple Silicon planning, and Ollama vs vLLM runtime trade-offs.",
+    href: `${prefix}/guides/ollama-vs-vllm-vram/`,
+    cta: "Read Guides",
+  },
+  {
+    title: "Compatibility Matrix & Error KB",
+    description: "Check hardware compatibility tiers and terminal-first fixes for common OOM and runtime errors.",
+    href: `${prefix}/matrix/`,
+    cta: "Open Matrix",
+  },
+  {
+    title: "Daily Blog & Benchmark Changelog",
+    description: "Read daily hardware analysis, benchmark deltas, and environment snapshots.",
+    href: `${prefix}/blog/`,
+    cta: "Read Blog",
+  },
+  {
+    title: "Data Status & Methodology",
+    description: "Inspect benchmark methodology, hardware runner health, and live data freshness.",
+    href: `${prefix}/about/methodology/`,
+    cta: "View Methodology",
+  },
+];
+---
+
+<main class="container">
+  <section class="hero">
+    <p class="eyebrow">About LocalVRAM</p>
+    <h1>LocalVRAM Technologies LLC</h1>
+    <p>
+      LocalVRAM Technologies LLC builds practical developer tools, verified local AI hardware benchmarks,
+      software systems, and automation workflows for teams and engineers deploying modern AI infrastructure.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href={homeHref}>Back to Home</a>
+      {!isCnBuild && <a class="btn btn-primary" href="https://agents.localvram.com/">LocalVRAM Agents</a>}
+      <a class="btn" href={`${prefix}/tools/vram-calculator/`}>VRAM Calculator</a>
+      <a class="btn" href={`${prefix}/models/`}>Model Catalog</a>
+      <a class="btn" href="mailto:contact@localvram.com">Contact: contact@localvram.com</a>
+    </div>
+  </section>
+
+  <section class="card-grid about-grid">
+    <article class="card">
+      <h2>Company Information</h2>
+      <dl class="about-dl">
+        <div>
+          <dt>Company Name</dt>
+          <dd><strong>LocalVRAM Technologies LLC</strong></dd>
+        </div>
+        <div>
+          <dt>Mailing Address</dt>
+          <dd>
+            30 N Gould St Ste N<br />
+            Sheridan, WY 82801
+          </dd>
+        </div>
+        <div>
+          <dt>Email</dt>
+          <dd>
+            <a class="text-link" href="mailto:contact@localvram.com">contact@localvram.com</a>
+          </dd>
+        </div>
+        <div>
+          <dt>Websites</dt>
+          <dd>
+            <a class="text-link" href={homeHref}>{siteDisplayUrl}</a>
+            {!isCnBuild && (
+              <>
+                <br />
+                <a class="text-link" href="https://agents.localvram.com/">https://agents.localvram.com</a>
+              </>
+            )}
+          </dd>
+        </div>
+      </dl>
+    </article>
+
+    <article class="card">
+      <h2>Business &amp; Services</h2>
+      <p>
+        LocalVRAM Technologies LLC operates in <strong>software development, AI solutions, SaaS, automation,
+        technical consulting, and related services</strong>.
+      </p>
+      <ul>
+        <li><strong>Software Development &amp; SaaS:</strong> Web applications, developer tooling, and reliable self-hosted or cloud software products.</li>
+        <li><strong>AI Solutions &amp; Automation:</strong> Local LLM evaluation, GPU/VRAM planning tools, and AI-powered workflow automation.</li>
+        <li><strong>Technical Consulting &amp; Related Services:</strong> Runtime selection, hardware sizing, deployment architecture, and engineering support.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="hero about-nav-section">
+    <h2>Explore Main Pages</h2>
+    <p>
+      Navigate directly to LocalVRAM's core calculators, benchmarks, model catalog, guides, and status monitors.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href={homeHref}>Home</a>
+      {!isCnBuild && <a class="btn btn-primary" href="https://agents.localvram.com/">LocalVRAM Agents</a>}
+      <a class="btn" href={`${prefix}/tools/vram-calculator/`}>VRAM Calculator</a>
+      <a class="btn" href={`${prefix}/tools/roi-calculator/`}>ROI Calculator</a>
+      <a class="btn" href={`${prefix}/models/`}>Model Catalog</a>
+      <a class="btn" href={`${prefix}/guides/`}>Guides</a>
+      <a class="btn" href={`${prefix}/hardware/verified-3090/`}>Verified on 3090</a>
+      <a class="btn" href={`${prefix}/hardware/apple-silicon-llm-guide/`}>Apple Silicon Guide</a>
+      <a class="btn" href={`${prefix}/matrix/`}>Compatibility Matrix</a>
+      <a class="btn" href={`${prefix}/errors/`}>Error KB</a>
+      <a class="btn" href={`${prefix}/blog/`}>Daily Blog</a>
+      <a class="btn" href={`${prefix}/benchmarks/changelog/`}>Benchmark Changelog</a>
+      <a class="btn" href={`${prefix}/about/methodology/`}>Methodology</a>
+      <a class="btn" href={`${prefix}/status/`}>Data Status</a>
+      <a class="btn" href="/legal/">Legal &amp; Privacy</a>
+    </div>
+  </section>
+
+  <section class="card-grid">
+    {mainPages.map((item) => (
+      <article class="card">
+        <h2>{item.title}</h2>
+        <p>{item.description}</p>
+        <a class="btn" href={item.href}>{item.cta}</a>
+      </article>
+    ))}
+  </section>
+</main>
