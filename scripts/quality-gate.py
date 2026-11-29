@@ -531,6 +531,8 @@ def main() -> None:
         sys.executable,
         str(site_update_checker),
         "--skip-home-sync-staleness",
+        "--skip-daily-publish-staleness",
+        "--allow-zero-published",
         "--report-file",
         "dist/seo-audit/site-update-health.json",
     ]

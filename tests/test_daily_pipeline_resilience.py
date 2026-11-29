@@ -17,8 +17,16 @@ class DailyPipelineResilienceTests(unittest.TestCase):
         quality_gate = (ROOT / "scripts" / "quality-gate.py").read_text(encoding="utf-8")
 
         self.assertIn("--skip-home-sync-staleness", quality_gate)
+        self.assertIn("--skip-daily-publish-staleness", quality_gate)
+        self.assertIn("--allow-zero-published", quality_gate)
         self.assertIn("check-cn-blog-sync.py", quality_gate)
         self.assertIn("--allow-stub", quality_gate)
+
+    def test_com_deploy_is_manual_only_until_production_cutover_approval(self):
+        workflow = (ROOT / ".github" / "workflows" / "deploy-com-site.yml").read_text(encoding="utf-8")
+
+        self.assertIn("workflow_dispatch:", workflow)
+        self.assertNotIn("workflow_run:", workflow)
 
     def test_cloudflare_worker_assets_directory_is_declared(self):
         config = json.loads((ROOT / "wrangler.jsonc").read_text(encoding="utf-8"))

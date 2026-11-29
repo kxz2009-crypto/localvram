@@ -873,9 +873,21 @@ def main() -> None:
             fallback_generated += 1
 
     run_at = dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z")
+    publish_status = "published"
+    skip_reason = ""
+    if not published:
+        if len(candidates) == 0:
+            publish_status = "skipped_no_candidates"
+            skip_reason = "no_eligible_candidates_with_min_publish_0" if min_publish == 0 else "no_eligible_candidates"
+        else:
+            publish_status = "skipped_all_filtered"
+            skip_reason = "all_candidates_skipped_with_min_publish_0" if min_publish == 0 else "all_candidates_skipped"
+
     run_summary = {
         "run_at": run_at,
         "queue_date": queue_date,
+        "status": publish_status,
+        "skip_reason": skip_reason,
         "candidate_count": len(candidates),
         "min_publish": min_publish,
         "max_publish": max_publish,
@@ -887,51 +899,35 @@ def main() -> None:
     }
 
     history.insert(0, run_summary)
-    log_payload["updated_at"] = run_at
+    log_payload["last_run_at"] = run_at
+    if published or not str(log_payload.get("updated_at") or "").strip():
+        log_payload["updated_at"] = run_at
     log_payload["last_run"] = run_summary
     log_payload["history"] = history[:history_limit]
     save_json(LOG_FILE, log_payload)
 
-    updates = load_json(UPDATES_FILE, {"items": []})
-    items = updates.get("items", []) if isinstance(updates, dict) else []
-    if not isinstance(items, list):
-        items = []
-    date_row: dict[str, Any] | None = None
-    for row in items:
-        if isinstance(row, dict) and str(row.get("date", "")).strip() == queue_date:
-            date_row = row
-            break
-    if date_row is None:
-        date_row = {"date": queue_date, "summary": "", "candidates": []}
-        items.insert(0, date_row)
     if published:
+        updates = load_json(UPDATES_FILE, {"items": []})
+        items = updates.get("items", []) if isinstance(updates, dict) else []
+        if not isinstance(items, list):
+            items = []
+        date_row: dict[str, Any] | None = None
+        for row in items:
+            if isinstance(row, dict) and str(row.get("date", "")).strip() == queue_date:
+                date_row = row
+                break
+        if date_row is None:
+            date_row = {"date": queue_date, "summary": "", "candidates": []}
+            items.insert(0, date_row)
         existing_posts = {p["slug"]: p for p in date_row.get("published_posts", []) if isinstance(p, dict) and p.get("slug")}
         existing_posts.update({p["slug"]: {"slug": p["slug"], "title": p["title"]} for p in published})
         date_row["published_posts"] = list(existing_posts.values())
         date_row["published_count"] = len(date_row["published_posts"])
         date_row["publish_run_at"] = run_at
+        updates["items"] = items[:40]
+        save_json(UPDATES_FILE, updates)
     else:
-        if int(date_row.get("published_count", 0) or 0) <= 0:
-            for old_run in history:
-                if not isinstance(old_run, dict):
-                    continue
-                if str(old_run.get("queue_date", "")).strip() != queue_date:
-                    continue
-                if int(old_run.get("published_count", 0) or 0) <= 0:
-                    continue
-                restored = old_run.get("published", [])
-                if isinstance(restored, list) and restored:
-                    date_row["published_posts"] = [
-                        {"slug": str(item.get("slug", "")).strip(), "title": str(item.get("title", "")).strip()}
-                        for item in restored
-                        if isinstance(item, dict)
-                    ]
-                    date_row["published_count"] = len(date_row["published_posts"])
-                    date_row["publish_run_at"] = str(old_run.get("run_at", "")).strip()
-                    break
-        date_row["publish_noop_run_at"] = run_at
-    updates["items"] = items[:40]
-    save_json(UPDATES_FILE, updates)
+        LOGGER.info("daily_publish_status=SKIP queue_date=%s reason=%s", queue_date, skip_reason)
 
     LOGGER.info("queue_date=%s", queue_date)
     LOGGER.info("candidate_count=%s", len(candidates))
