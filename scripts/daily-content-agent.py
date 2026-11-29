@@ -891,29 +891,36 @@ def main() -> None:
             }
         )
 
-    updates = load_json(UPDATES_FILE, {"items": []})
-    updates["items"] = [row for row in updates.get("items", []) if row.get("date") != today_iso]
-    updates["items"].insert(
-        0,
-        {
-            "date": today_iso,
-            "summary": "Agent ranked SEO opportunities, filtered repeated topics, and generated review-ready content drafts.",
-            "candidates": draft_records,
-        },
-    )
-    updates["items"] = updates["items"][:30]
-    save_json(UPDATES_FILE, updates)
+    if draft_records:
+        updates = load_json(UPDATES_FILE, {"items": []})
+        updates["items"] = [row for row in updates.get("items", []) if row.get("date") != today_iso]
+        updates["items"].insert(
+            0,
+            {
+                "date": today_iso,
+                "summary": "Agent ranked SEO opportunities, filtered repeated topics, and generated review-ready content drafts.",
+                "candidates": draft_records,
+            },
+        )
+        updates["items"] = updates["items"][:30]
+        save_json(UPDATES_FILE, updates)
+    else:
+        LOGGER.info("daily_content_status=SKIP date=%s reason=no_eligible_candidates_after_dedup", today_iso)
 
     draft_index = load_json(DRAFT_INDEX_FILE, {"updated_at": "", "items": []})
     existing = [row for row in draft_index.get("items", []) if row.get("date") != today_iso]
-    draft_index["updated_at"] = f"{today_iso}T00:00:00Z"
-    draft_index["items"] = (draft_records + existing)[:120]
+    draft_index["last_run_at"] = f"{today_iso}T00:00:00Z"
+    draft_index["last_run_status"] = "drafts_generated" if draft_records else "skipped_no_candidates"
+    if draft_records:
+        draft_index["updated_at"] = f"{today_iso}T00:00:00Z"
+        draft_index["items"] = (draft_records + existing)[:120]
     save_json(DRAFT_INDEX_FILE, draft_index)
 
     LOGGER.info("daily content drafts generated:")
     for idx, row in enumerate(draft_records, start=1):
         LOGGER.info("%s. %s | score=%s | %s", idx, row["slug"], row["score"], row["draft_path"])
-    LOGGER.info("updated %s", UPDATES_FILE)
+    if draft_records:
+        LOGGER.info("updated %s", UPDATES_FILE)
     LOGGER.info("updated %s", DRAFT_INDEX_FILE)
 
 

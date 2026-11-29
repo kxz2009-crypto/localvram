@@ -262,9 +262,13 @@ jobs:
 
           if [ "${published_count}" -le 0 ]; then
             echo "zero_publish=true" >> "${GITHUB_OUTPUT}"
+            echo "publish_status=SKIP" >> "${GITHUB_OUTPUT}"
+            echo "daily_publish_status=SKIP queue_date=${queue_date} candidate_count=${candidate_count}"
+            echo "::notice title=DailyPublishSkipped::daily content run skipped publish (published_count=0, queue_date=${queue_date}, candidate_count=${candidate_count}, min_publish=0)"
             echo "::warning title=ZeroPublishDetected::daily content run completed with published_count=0 (queue_date=${queue_date}, candidate_count=${candidate_count})"
           else
             echo "zero_publish=false" >> "${GITHUB_OUTPUT}"
+            echo "publish_status=PUBLISHED" >> "${GITHUB_OUTPUT}"
           fi
 
       - name: Finalize pipeline status (daily)

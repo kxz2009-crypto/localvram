@@ -64,8 +64,11 @@ def check_site_update_health(
     max_daily_publish_age_hours: int = 48,
     max_daily_update_date_age_days: int = 2,
     enforce_home_sync_staleness: bool = True,
+    enforce_daily_publish_staleness: bool = True,
+    allow_zero_published: bool = False,
 ) -> dict[str, Any]:
     errors: list[str] = []
+    warnings: list[str] = []
 
     status_payload = load_json(status_file) if status_file.exists() else {}
     publish_payload = load_json(content_publish_file) if content_publish_file.exists() else {}
@@ -83,8 +86,12 @@ def check_site_update_health(
     home_sync_age_h = age_hours(now_utc, home_sync_at)
     if home_sync_at is None:
         errors.append("invalid_home_sync")
-    elif enforce_home_sync_staleness and home_sync_age_h > max(0, int(max_home_sync_age_hours)):
-        errors.append(f"home_sync_stale(age_hours={home_sync_age_h}, max_hours={int(max_home_sync_age_hours)})")
+    elif home_sync_age_h > max(0, int(max_home_sync_age_hours)):
+        msg = f"home_sync_stale(age_hours={home_sync_age_h}, max_hours={int(max_home_sync_age_hours)})"
+        if enforce_home_sync_staleness:
+            errors.append(msg)
+        else:
+            warnings.append(msg)
 
     publish_updated_raw = str(publish_payload.get("updated_at") or "").strip()
     publish_updated_at = parse_iso_utc(publish_updated_raw)
@@ -92,7 +99,11 @@ def check_site_update_health(
     if publish_updated_at is None:
         errors.append("invalid_daily_publish_updated_at")
     elif publish_age_h > max(0, int(max_daily_publish_age_hours)):
-        errors.append(f"daily_publish_stale(age_hours={publish_age_h}, max_hours={int(max_daily_publish_age_hours)})")
+        msg = f"daily_publish_stale(age_hours={publish_age_h}, max_hours={int(max_daily_publish_age_hours)})"
+        if enforce_daily_publish_staleness:
+            errors.append(msg)
+        else:
+            warnings.append(msg)
 
     last_run = publish_payload.get("last_run") if isinstance(publish_payload.get("last_run"), dict) else {}
     queue_date = str(last_run.get("queue_date") or "").strip()
@@ -102,7 +113,11 @@ def check_site_update_health(
     except (TypeError, ValueError):
         published_count = 0
     if published_count <= 0:
-        errors.append(f"daily_publish_zero_published(queue_date={queue_date or 'unknown'})")
+        msg = f"daily_publish_zero_published(queue_date={queue_date or 'unknown'})"
+        if allow_zero_published:
+            warnings.append(msg)
+        else:
+            errors.append(msg)
 
     latest_slug = ""
     latest_out_file = ""
@@ -132,9 +147,11 @@ def check_site_update_health(
     else:
         latest_update_age_days = (now_utc.date() - latest_update_at.date()).days
         if latest_update_age_days > max(0, int(max_daily_update_date_age_days)):
-            errors.append(
-                f"daily_update_date_stale(age_days={latest_update_age_days}, max_days={int(max_daily_update_date_age_days)})"
-            )
+            msg = f"daily_update_date_stale(age_days={latest_update_age_days}, max_days={int(max_daily_update_date_age_days)})"
+            if enforce_daily_publish_staleness:
+                errors.append(msg)
+            else:
+                warnings.append(msg)
 
     if latest_slug and latest_update_slugs and latest_slug not in latest_update_slugs:
         errors.append(f"daily_publish_not_in_update_feed(slug={latest_slug})")
@@ -149,6 +166,8 @@ def check_site_update_health(
             "max_daily_publish_age_hours": int(max_daily_publish_age_hours),
             "max_daily_update_date_age_days": int(max_daily_update_date_age_days),
             "enforce_home_sync_staleness": bool(enforce_home_sync_staleness),
+            "enforce_daily_publish_staleness": bool(enforce_daily_publish_staleness),
+            "allow_zero_published": bool(allow_zero_published),
         },
         "home_sync": {
             "last_sync": home_sync_raw,
@@ -168,6 +187,7 @@ def check_site_update_health(
         },
         "result": "ok" if not errors else "failed",
         "errors": errors,
+        "warnings": warnings,
     }
     return report
 
@@ -185,6 +205,16 @@ def main() -> int:
         action="store_true",
         help="Report homepage hardware sync age without failing when it exceeds the staleness threshold.",
     )
+    parser.add_argument(
+        "--skip-daily-publish-staleness",
+        action="store_true",
+        help="Report daily publish/update staleness as warnings without failing code/benchmark pipelines.",
+    )
+    parser.add_argument(
+        "--allow-zero-published",
+        action="store_true",
+        help="Report published_count=0 as a warning instead of failing (compatible with --min-publish 0).",
+    )
     parser.add_argument("--report-file", default="")
     args = parser.parse_args()
 
@@ -198,6 +228,8 @@ def main() -> int:
         max_daily_publish_age_hours=args.max_daily_publish_age_hours,
         max_daily_update_date_age_days=args.max_daily_update_date_age_days,
         enforce_home_sync_staleness=not args.skip_home_sync_staleness,
+        enforce_daily_publish_staleness=not args.skip_daily_publish_staleness,
+        allow_zero_published=bool(args.allow_zero_published),
     )
 
     if args.report_file:
@@ -214,6 +246,8 @@ def main() -> int:
         report["daily_publish"]["published_count"],
     )
     LOGGER.info("daily_updates_latest_date=%s", report["daily_updates"]["latest_date"] or "unknown")
+    if report["warnings"]:
+        LOGGER.warning("site_update_health=warnings warnings=%s", ",".join(report["warnings"]))
     if report["errors"]:
         LOGGER.error("site_update_health=failed errors=%s", ",".join(report["errors"]))
         return 1

@@ -1,9 +1,8 @@
 name: Deploy COM Site
 
+# Production auto-deploy is intentionally paused pending Phase 2 Cloudflare audit
+# and explicit Phase 3 production cutover approval. Manual workflow_dispatch only.
 on:
-  workflow_run:
-    workflows: ["CI", "Daily Content Agent"]
-    types: [completed]
   workflow_dispatch:
     inputs:
       ref:
@@ -26,15 +25,7 @@ concurrency:
 
 jobs:
   deploy-com-site:
-    if: >-
-      ${{
-        github.event_name == 'workflow_dispatch' ||
-        (
-          vars.COM_AUTO_DEPLOY_ENABLED == 'true' &&
-          github.event.workflow_run.conclusion == 'success' &&
-          github.event.workflow_run.head_branch == 'main'
-        )
-      }}
+    if: ${{ github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest
     env:
       ASTRO_TELEMETRY_DISABLED: "1"
