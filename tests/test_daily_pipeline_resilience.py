@@ -28,6 +28,13 @@ class DailyPipelineResilienceTests(unittest.TestCase):
         self.assertIn("workflow_dispatch:", workflow)
         self.assertNotIn("workflow_run:", workflow)
 
+    def test_cn_deploy_is_manual_only_so_zero_publish_skip_never_auto_deploys(self):
+        workflow = (ROOT / ".github" / "workflows" / "deploy-cn-site.yml").read_text(encoding="utf-8")
+
+        self.assertIn("workflow_dispatch:", workflow)
+        self.assertNotIn("workflow_run:", workflow)
+        self.assertNotIn("github.event.workflow_run", workflow)
+
     def test_cloudflare_worker_assets_directory_is_declared(self):
         config = json.loads((ROOT / "wrangler.jsonc").read_text(encoding="utf-8"))
 

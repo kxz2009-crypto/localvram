@@ -1,9 +1,9 @@
 name: Deploy CN Site
 
+# CN production auto-deploy is intentionally paused so Daily Content Agent
+# zero-publish SKIP runs cannot auto-trigger production releases.
+# Manual workflow_dispatch only until CN deploy mechanism is separately reviewed.
 on:
-  workflow_run:
-    workflows: ["Daily Content Agent"]
-    types: [completed]
   workflow_dispatch:
     inputs:
       dry_run_only:
@@ -89,8 +89,7 @@ permissions:
 
 jobs:
   deploy-cn-site:
-    if: >-
-      ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main') }}
+    if: ${{ github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest
     env:
       ASTRO_TELEMETRY_DISABLED: "1"
