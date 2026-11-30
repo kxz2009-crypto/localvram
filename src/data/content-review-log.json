@@ -1,47 +1,29 @@
 {
   "version": "2026.02.26",
-  "updated_at": "2026-11-12T07:33:51.241181Z",
+  "updated_at": "2026-11-30T08:52:51.773386Z",
   "last_run": {
-    "run_at": "2026-11-12T07:33:51.241181Z",
-    "queue_date": "2026-11-12",
-    "reviewed_count": 2,
-    "auto_approved_count": 2,
+    "run_at": "2026-11-30T08:52:51.773386Z",
+    "queue_date": "2026-11-30",
+    "reviewed_count": 0,
+    "auto_approved_count": 0,
     "pending_manual_review_count": 0,
     "rejected_manual_count": 0,
     "high_risk_count": 0,
     "risk_flag_counts": {},
-    "items": [
-      {
-        "draft": "content-queue/2026-11-12/01-model-qwen3-vl-32b-vram-requirements-rtx-3090.md",
-        "slug": "model-qwen3-vl-32b-vram-requirements-rtx-3090",
-        "score": 3400.0,
-        "status_before": "draft",
-        "status_after": "approved_auto",
-        "word_count": 635,
-        "risk_flags": [],
-        "similarity": {
-          "score": 0.8742,
-          "topic_score": 0.5625,
-          "slug": "2026-08-03-qwen3-8b-setup-playbook"
-        }
-      },
-      {
-        "draft": "content-queue/2026-11-12/02-model-qwen3-vl-32b-instruct-q8-0-vram-requirements-rtx-3090.md",
-        "slug": "model-qwen3-vl-32b-instruct-q8-0-vram-requirements-rtx-3090",
-        "score": 3400.0,
-        "status_before": "draft",
-        "status_after": "approved_auto",
-        "word_count": 647,
-        "risk_flags": [],
-        "similarity": {
-          "score": 0.86,
-          "topic_score": 0.4706,
-          "slug": "2026-09-03-qwen3-coder-30b-setup-playbook"
-        }
-      }
-    ]
+    "items": []
   },
   "history": [
+    {
+      "run_at": "2026-11-30T08:52:51.773386Z",
+      "queue_date": "2026-11-30",
+      "reviewed_count": 0,
+      "auto_approved_count": 0,
+      "pending_manual_review_count": 0,
+      "rejected_manual_count": 0,
+      "high_risk_count": 0,
+      "risk_flag_counts": {},
+      "items": []
+    },
     {
       "run_at": "2026-11-12T07:33:51.241181Z",
       "queue_date": "2026-11-12",
@@ -1142,17 +1124,6 @@
     {
       "run_at": "2026-07-16T03:47:33.588729Z",
       "queue_date": "2026-07-16",
-      "reviewed_count": 0,
-      "auto_approved_count": 0,
-      "pending_manual_review_count": 0,
-      "rejected_manual_count": 0,
-      "high_risk_count": 0,
-      "risk_flag_counts": {},
-      "items": []
-    },
-    {
-      "run_at": "2026-07-15T03:44:36.726016Z",
-      "queue_date": "2026-07-15",
       "reviewed_count": 0,
       "auto_approved_count": 0,
       "pending_manual_review_count": 0,

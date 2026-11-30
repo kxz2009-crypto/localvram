@@ -2,47 +2,34 @@
   "version": "2026.02.26",
   "updated_at": "2026-11-12T07:33:51.306501Z",
   "last_run": {
-    "run_at": "2026-11-12T07:33:51.306501Z",
-    "queue_date": "2026-11-12",
-    "candidate_count": 2,
+    "run_at": "2026-11-30T08:52:51.826763Z",
+    "queue_date": "2026-11-30",
+    "status": "skipped_no_candidates",
+    "skip_reason": "no_eligible_candidates_with_min_publish_0",
+    "candidate_count": 0,
     "min_publish": 0,
     "max_publish": 2,
-    "published_count": 2,
+    "published_count": 0,
     "fallback_generated_count": 0,
     "skipped_count": 0,
-    "published": [
-      {
-        "slug": "model-qwen3-vl-32b-instruct-q8-0-vram-requirements-rtx-3090",
-        "title": "qwen3-vl:32B-instruct-q8 0 VRAM Requirements RTX 3090: GPU and VRAM Sizing Guide (2026)",
-        "topic_key": "qwen3-vl-32b-instruct-q8-0-vram-requirements-rtx-3090",
-        "score": 3400.0,
-        "source_draft": "content-queue/2026-11-12/02-model-qwen3-vl-32b-instruct-q8-0-vram-requirements-rtx-3090.md",
-        "out_file": "src/content/blog/model-qwen3-vl-32b-instruct-q8-0-vram-requirements-rtx-3090.md",
-        "intent": "hardware",
-        "model_tag": "qwen3-vl:32b-instruct-q8_0",
-        "model_key": "qwen3-vl-32b-instruct-q8-0",
-        "traffic_priority": "benchmark_then_publish",
-        "ollama_updated_label": "",
-        "benchmark_measured_at": ""
-      },
-      {
-        "slug": "model-qwen3-vl-32b-vram-requirements-rtx-3090",
-        "title": "qwen3-vl:32B VRAM Requirements RTX 3090: Practical GPU Selection for Stable Local Inference (2026)",
-        "topic_key": "qwen3-vl-32b-vram-requirements-rtx-3090",
-        "score": 3400.0,
-        "source_draft": "content-queue/2026-11-12/01-model-qwen3-vl-32b-vram-requirements-rtx-3090.md",
-        "out_file": "src/content/blog/model-qwen3-vl-32b-vram-requirements-rtx-3090.md",
-        "intent": "hardware",
-        "model_tag": "qwen3-vl:32b",
-        "model_key": "qwen3-vl-32b",
-        "traffic_priority": "benchmark_then_publish",
-        "ollama_updated_label": "",
-        "benchmark_measured_at": ""
-      }
-    ],
+    "published": [],
     "skipped": []
   },
   "history": [
+    {
+      "run_at": "2026-11-30T08:52:51.826763Z",
+      "queue_date": "2026-11-30",
+      "status": "skipped_no_candidates",
+      "skip_reason": "no_eligible_candidates_with_min_publish_0",
+      "candidate_count": 0,
+      "min_publish": 0,
+      "max_publish": 2,
+      "published_count": 0,
+      "fallback_generated_count": 0,
+      "skipped_count": 0,
+      "published": [],
+      "skipped": []
+    },
     {
       "run_at": "2026-11-12T07:33:51.306501Z",
       "queue_date": "2026-11-12",
@@ -1505,28 +1492,7 @@
         }
       ],
       "skipped": []
-    },
-    {
-      "run_at": "2026-07-15T03:44:36.807467Z",
-      "queue_date": "2026-07-15",
-      "candidate_count": 0,
-      "min_publish": 1,
-      "max_publish": 2,
-      "published_count": 1,
-      "fallback_generated_count": 1,
-      "skipped_count": 0,
-      "published": [
-        {
-          "slug": "daily-local-llm-benchmark-snapshot-2026-07-15",
-          "title": "Today's Local LLM Pick: qwen2.5-coder:32b on RTX 3090 (2026)",
-          "topic_key": "daily-benchmark-fallback-2026-07-15-daily-local-llm-benchmark-snapshot-2026-07-15",
-          "score": 120.0,
-          "source_draft": "system:fallback-daily-generator",
-          "out_file": "src/content/blog/daily-local-llm-benchmark-snapshot-2026-07-15.md",
-          "intent": "benchmark"
-        }
-      ],
-      "skipped": []
     }
-  ]
+  ],
+  "last_run_at": "2026-11-30T08:52:51.826763Z"
 }
