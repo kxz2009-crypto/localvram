@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:52:11Z",
+  "updated_at": "2026-11-30T08:54:04Z",
   "workflows": {
     "weekly_benchmark": {
       "workflow_key": "weekly_benchmark",
@@ -30,18 +30,31 @@
     "daily_content": {
       "workflow_key": "daily_content",
       "workflow_name": "Daily Content Agent",
-      "run_id": "46239844044",
-      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/46239844044",
+      "run_id": "46385443132",
+      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/46385443132",
       "status": "completed",
-      "conclusion": "failure",
+      "conclusion": "success",
       "event": "schedule",
-      "head_sha": "00e0de4ce705c49db2c9a9d475f32292b1dd7dd9",
-      "failure_class": "daily_content_failed",
-      "failure_detail": "quality-gate.py failed",
-      "updated_at": "2026-11-29T07:52:11Z"
+      "head_sha": "95e1e104f1141e86c9146bd5e4a1190d354b6a40",
+      "failure_class": "none",
+      "failure_detail": "",
+      "updated_at": "2026-11-30T08:54:04Z"
     }
   },
   "history": [
+    {
+      "workflow_key": "daily_content",
+      "workflow_name": "Daily Content Agent",
+      "run_id": "46385443132",
+      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/46385443132",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "head_sha": "95e1e104f1141e86c9146bd5e4a1190d354b6a40",
+      "failure_class": "none",
+      "failure_detail": "",
+      "updated_at": "2026-11-30T08:54:04Z"
+    },
     {
       "workflow_key": "daily_content",
       "workflow_name": "Daily Content Agent",
@@ -808,19 +821,6 @@
       "failure_class": "publish_workflow_failed",
       "failure_detail": "",
       "updated_at": "2026-10-14T07:46:42Z"
-    },
-    {
-      "workflow_key": "weekly_benchmark",
-      "workflow_name": "Weekly Benchmark",
-      "run_id": "38528865707",
-      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/38528865707",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "head_sha": "7fef5f5e0b1bf127b59188504aa56a53af945341",
-      "failure_class": "none",
-      "failure_detail": "",
-      "updated_at": "2026-10-14T07:46:29Z"
     }
   ]
 }
