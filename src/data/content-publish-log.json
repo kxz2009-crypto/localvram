@@ -2,8 +2,8 @@
   "version": "2026.02.26",
   "updated_at": "2026-11-12T07:33:51.306501Z",
   "last_run": {
-    "run_at": "2026-11-30T08:52:51.826763Z",
-    "queue_date": "2026-11-30",
+    "run_at": "2026-12-01T16:28:54.353097Z",
+    "queue_date": "2026-12-01",
     "status": "skipped_no_candidates",
     "skip_reason": "no_eligible_candidates_with_min_publish_0",
     "candidate_count": 0,
@@ -16,6 +16,20 @@
     "skipped": []
   },
   "history": [
+    {
+      "run_at": "2026-12-01T16:28:54.353097Z",
+      "queue_date": "2026-12-01",
+      "status": "skipped_no_candidates",
+      "skip_reason": "no_eligible_candidates_with_min_publish_0",
+      "candidate_count": 0,
+      "min_publish": 0,
+      "max_publish": 2,
+      "published_count": 0,
+      "fallback_generated_count": 0,
+      "skipped_count": 0,
+      "published": [],
+      "skipped": []
+    },
     {
       "run_at": "2026-11-30T08:52:51.826763Z",
       "queue_date": "2026-11-30",
@@ -1470,29 +1484,7 @@
           "reason": "similar_slug:q4-vs-q8-quality-loss-ollama"
         }
       ]
-    },
-    {
-      "run_at": "2026-07-16T03:47:33.679402Z",
-      "queue_date": "2026-07-16",
-      "candidate_count": 0,
-      "min_publish": 1,
-      "max_publish": 2,
-      "published_count": 1,
-      "fallback_generated_count": 1,
-      "skipped_count": 0,
-      "published": [
-        {
-          "slug": "daily-local-llm-benchmark-snapshot-2026-07-16",
-          "title": "Today's Local LLM Pick: qwq:32b on RTX 3090 (2026)",
-          "topic_key": "daily-benchmark-fallback-2026-07-16-daily-local-llm-benchmark-snapshot-2026-07-16",
-          "score": 120.0,
-          "source_draft": "system:fallback-daily-generator",
-          "out_file": "src/content/blog/daily-local-llm-benchmark-snapshot-2026-07-16.md",
-          "intent": "benchmark"
-        }
-      ],
-      "skipped": []
     }
   ],
-  "last_run_at": "2026-11-30T08:52:51.826763Z"
+  "last_run_at": "2026-12-01T16:28:54.353097Z"
 }
