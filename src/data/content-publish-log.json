@@ -2,8 +2,8 @@
   "version": "2026.02.26",
   "updated_at": "2026-11-12T07:33:51.306501Z",
   "last_run": {
-    "run_at": "2026-12-01T16:28:54.353097Z",
-    "queue_date": "2026-12-01",
+    "run_at": "2026-12-02T21:54:33.440486Z",
+    "queue_date": "2026-12-02",
     "status": "skipped_no_candidates",
     "skip_reason": "no_eligible_candidates_with_min_publish_0",
     "candidate_count": 0,
@@ -16,6 +16,20 @@
     "skipped": []
   },
   "history": [
+    {
+      "run_at": "2026-12-02T21:54:33.440486Z",
+      "queue_date": "2026-12-02",
+      "status": "skipped_no_candidates",
+      "skip_reason": "no_eligible_candidates_with_min_publish_0",
+      "candidate_count": 0,
+      "min_publish": 0,
+      "max_publish": 2,
+      "published_count": 0,
+      "fallback_generated_count": 0,
+      "skipped_count": 0,
+      "published": [],
+      "skipped": []
+    },
     {
       "run_at": "2026-12-01T16:28:54.353097Z",
       "queue_date": "2026-12-01",
@@ -1438,53 +1452,7 @@
         }
       ],
       "skipped": []
-    },
-    {
-      "run_at": "2026-08-03T12:17:07.215018Z",
-      "queue_date": "2026-08-03",
-      "candidate_count": 3,
-      "min_publish": 1,
-      "max_publish": 2,
-      "published_count": 2,
-      "fallback_generated_count": 0,
-      "skipped_count": 1,
-      "published": [
-        {
-          "slug": "2026-08-03-qwen3-8b-setup-playbook",
-          "title": "qwen3:8B RTX 3090 Local Benchmark Setup Playbook: Practical GPU Selection for Stable Local Inference (2026)",
-          "topic_key": "qwen3-8b-rtx-3090-local-benchmark-setup-playbook",
-          "score": 216.0,
-          "source_draft": "content-queue/2026-08-03/03-2026-08-03-qwen3-8b-setup-playbook.md",
-          "out_file": "src/content/blog/2026-08-03-qwen3-8b-setup-playbook.md",
-          "intent": "hardware",
-          "model_tag": "qwen3:8b",
-          "model_key": "qwen3-8b",
-          "traffic_priority": "fallback",
-          "ollama_updated_label": "",
-          "benchmark_measured_at": "2026-07-08T15:58:01Z"
-        },
-        {
-          "slug": "2026-08-03-qwen3-coder-30b-hardware-upgrade",
-          "title": "qwen3-coder:30B RTX 3090 Local Benchmark Hardware Upgrade: VRAM Fit and Quantization Plan (2026)",
-          "topic_key": "qwen3-coder-30b-rtx-3090-local-benchmark-hardware-upgrade",
-          "score": 216.0,
-          "source_draft": "content-queue/2026-08-03/02-2026-08-03-qwen3-coder-30b-hardware-upgrade.md",
-          "out_file": "src/content/blog/2026-08-03-qwen3-coder-30b-hardware-upgrade.md",
-          "intent": "hardware",
-          "model_tag": "qwen3-coder:30b",
-          "model_key": "qwen3-coder-30b",
-          "traffic_priority": "fallback",
-          "ollama_updated_label": "",
-          "benchmark_measured_at": "2026-07-08T15:58:01Z"
-        }
-      ],
-      "skipped": [
-        {
-          "draft": "content-queue/2026-08-03/01-q4-vs-q8-quality-loss-ollama-guide.md",
-          "reason": "similar_slug:q4-vs-q8-quality-loss-ollama"
-        }
-      ]
     }
   ],
-  "last_run_at": "2026-12-01T16:28:54.353097Z"
+  "last_run_at": "2026-12-02T21:54:33.440486Z"
 }
