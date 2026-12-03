@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-11-11T09:17:57Z",
+  "updated_at": "2026-12-03T00:20:13Z",
   "items": [
+    {
+      "date": "2026-12-03",
+      "title": "Weekly benchmark run (7 successful model(s))",
+      "environment": "NVIDIA GeForce RTX 3090 | driver 610.88 | Ollama 0.33.2",
+      "changes": [
+        "qwen3:8b avg 113.09 tok/s, avg latency 1.384s (2 run(s))",
+        "deepseek-r1:14b avg 68.578 tok/s, avg latency 2.098s (2 run(s))",
+        "qwen3-coder:30b avg 150.302 tok/s, avg latency 0.803s (2 run(s))",
+        "qwen3.6:27b avg 36.989 tok/s, avg latency 3.108s (2 run(s))",
+        "ministral-3:14b avg 71.651 tok/s, avg latency 2.043s (2 run(s))",
+        "mistral-small:22b avg 52.393 tok/s, avg latency 1.93s (2 run(s))",
+        "gemma3:27b avg 37.371 tok/s, avg latency 2.92s (2 run(s))",
+        "Skipped/failed targets: qwen2.5, qwen3.5:27b, llama3.3, qwen2.5-coder, gpt-oss"
+      ]
+    },
     {
       "date": "2026-11-11",
       "title": "Weekly benchmark run (8 successful model(s))",
@@ -681,15 +696,6 @@
         "deepseek-r1:14b avg 75.704 tok/s, avg latency 1.83s (2 run(s))",
         "qwen2.5:14b avg 78.324 tok/s, avg latency 0.789s (2 run(s))",
         "qwen3-coder:30b avg 146.745 tok/s, avg latency 0.64s (2 run(s))"
-      ]
-    },
-    {
-      "date": "2026-02-24",
-      "title": "Weekly benchmark run (1 successful model(s))",
-      "environment": "NVIDIA GeForce RTX 3090 | driver 591.74 | Ollama 0.15.6",
-      "changes": [
-        "qwen3:8b avg 122.951 tok/s, avg latency 1.146s (2 run(s))",
-        "Skipped/failed targets: llama3:8b, deepseek-r1:8b"
       ]
     }
   ]
