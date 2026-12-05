@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-04T01:23:14.662884Z",
+  "generated_at": "2026-12-05T08:16:44.309858Z",
   "window_days": 30,
-  "window_start": "2026-11-04T01:23:14.662884Z",
-  "window_end": "2026-12-04T01:23:14.662884Z",
+  "window_start": "2026-11-05T08:16:44.309858Z",
+  "window_end": "2026-12-05T08:16:44.309858Z",
   "sources": {
     "search_console_file": "src/data/search-console-keywords.json",
     "affiliate_events_file": "src/data/affiliate-click-events.json",
     "search_console_window": {
-      "start_date": "2026-10-20",
-      "end_date": "2026-11-16",
+      "start_date": "2026-11-07",
+      "end_date": "2026-12-04",
       "days": 28
     },
-    "search_console_updated_at": "2026-11-16T09:53:46Z"
+    "search_console_updated_at": "2026-12-04T13:42:35Z"
   },
   "funnel": {
     "organic_search_clicks": 0,
     "decision_page_clicks": 0,
-    "affiliate_redirect_clicks": 411,
-    "cloud_redirect_clicks": 185,
-    "hardware_redirect_clicks": 226,
+    "affiliate_redirect_clicks": 423,
+    "cloud_redirect_clicks": 190,
+    "hardware_redirect_clicks": 233,
     "search_to_affiliate_pct": null,
     "search_to_cloud_pct": null,
     "affiliate_to_cloud_pct": null,
-    "cloud_share_of_redirects_pct": 45.01
+    "cloud_share_of_redirects_pct": 44.92
   },
   "breakdown": {
     "providers": [
       {
         "provider": "amazon",
-        "clicks": 226,
-        "share_pct": 54.99
+        "clicks": 233,
+        "share_pct": 55.08
       },
       {
         "provider": "runpod",
-        "clicks": 116,
-        "share_pct": 28.22
+        "clicks": 119,
+        "share_pct": 28.13
       },
       {
         "provider": "vast",
-        "clicks": 69,
-        "share_pct": 16.79
+        "clicks": 71,
+        "share_pct": 16.78
       }
     ],
     "routes": [
       {
         "route": "/recommends/rtx-3090-24gb",
-        "clicks": 134,
-        "share_pct": 32.6
+        "clicks": 139,
+        "share_pct": 32.86
       },
       {
         "route": "/go/runpod",
-        "clicks": 116,
-        "share_pct": 28.22
+        "clicks": 119,
+        "share_pct": 28.13
       },
       {
         "route": "/go/vast",
-        "clicks": 69,
-        "share_pct": 16.79
+        "clicks": 71,
+        "share_pct": 16.78
       },
       {
         "route": "/recommends/rtx-4090-24gb",
-        "clicks": 34,
-        "share_pct": 8.27
+        "clicks": 36,
+        "share_pct": 8.51
       },
       {
         "route": "/recommends/atx3-1000w-psu",
         "clicks": 29,
-        "share_pct": 7.06
+        "share_pct": 6.86
       },
       {
         "route": "/recommends/high-airflow-case",
         "clicks": 29,
-        "share_pct": 7.06
+        "share_pct": 6.86
       }
     ],
     "source_pages": [
       {
         "page": "unknown",
-        "clicks": 358
+        "clicks": 371
       },
       {
         "page": "/",
-        "clicks": 41
+        "clicks": 40
       },
       {
         "page": "/go/runpod",
@@ -110,17 +110,12 @@
     ],
     "search_landings": [
       {
-        "landing": "/ar/models/gpt-oss-120b-fp16/",
+        "landing": "/ar/models/zephyr-7b-fp16/",
         "clicks": 0,
         "share_pct": 0.0
       },
       {
-        "landing": "/ar/models/qwen3-32b-q4/",
-        "clicks": 0,
-        "share_pct": 0.0
-      },
-      {
-        "landing": "/ar/models/qwen3-32b-q8/",
+        "landing": "/ar/models/qwen3-4b-q8/",
         "clicks": 0,
         "share_pct": 0.0
       },
@@ -130,37 +125,7 @@
         "share_pct": 0.0
       },
       {
-        "landing": "/de/blog/",
-        "clicks": 0,
-        "share_pct": 0.0
-      },
-      {
-        "landing": "/de/tools/quantization-blind-test/",
-        "clicks": 0,
-        "share_pct": 0.0
-      },
-      {
-        "landing": "/de/guides/ollama-local-cluster-network/",
-        "clicks": 0,
-        "share_pct": 0.0
-      },
-      {
-        "landing": "/de/status/conversion-funnel/",
-        "clicks": 0,
-        "share_pct": 0.0
-      },
-      {
-        "landing": "/de/errors/cuda-out-of-memory/",
-        "clicks": 0,
-        "share_pct": 0.0
-      },
-      {
-        "landing": "/de/models/dolphin3-8b-q4/",
-        "clicks": 0,
-        "share_pct": 0.0
-      },
-      {
-        "landing": "/de/models/qwen25-coder-3b-q5/",
+        "landing": "/de/hardware/verified-3090/",
         "clicks": 0,
         "share_pct": 0.0
       },
@@ -175,7 +140,12 @@
         "share_pct": 0.0
       },
       {
-        "landing": "/en/blog/",
+        "landing": "/en/blog/16gb-vram-model-selection-guide/",
+        "clicks": 0,
+        "share_pct": 0.0
+      },
+      {
+        "landing": "/en/hardware/verified-3090/",
         "clicks": 0,
         "share_pct": 0.0
       },
@@ -185,39 +155,69 @@
         "share_pct": 0.0
       },
       {
-        "landing": "/en/updates/",
+        "landing": "/en/guides/best-rag-models/",
         "clicks": 0,
         "share_pct": 0.0
       },
       {
-        "landing": "/en/blog/16gb-vram-model-selection-guide/",
+        "landing": "/en/guides/best-coding-models/",
         "clicks": 0,
         "share_pct": 0.0
       },
       {
-        "landing": "/en/models/qwen-14b-q4/",
+        "landing": "/en/",
         "clicks": 0,
         "share_pct": 0.0
       },
       {
-        "landing": "/en/models/qwen2-72b-q4/",
+        "landing": "/es/hardware/verified-3090/",
         "clicks": 0,
         "share_pct": 0.0
       },
       {
-        "landing": "/en/models/qwen-18b-q5/",
+        "landing": "/es/models/gemma3-4b-q8/",
+        "clicks": 0,
+        "share_pct": 0.0
+      },
+      {
+        "landing": "/fr/multimodal/",
+        "clicks": 0,
+        "share_pct": 0.0
+      },
+      {
+        "landing": "/fr/models/qwen-4b-q4/",
+        "clicks": 0,
+        "share_pct": 0.0
+      },
+      {
+        "landing": "/fr/",
+        "clicks": 0,
+        "share_pct": 0.0
+      },
+      {
+        "landing": "/fr/tools/vram-calculator/",
+        "clicks": 0,
+        "share_pct": 0.0
+      },
+      {
+        "landing": "/hi/models/qwen-14b-q4/",
+        "clicks": 0,
+        "share_pct": 0.0
+      },
+      {
+        "landing": "/hi/models/nemotron3-33b-fp16/",
         "clicks": 0,
         "share_pct": 0.0
       }
     ]
   },
   "data_quality": {
-    "search_console_items": 118,
-    "affiliate_event_items_total": 620,
-    "affiliate_event_items_in_window": 411,
+    "search_console_items": 60,
+    "affiliate_event_items_total": 629,
+    "affiliate_event_items_in_window": 423,
     "has_affiliate_event_feed": true,
-    "unattributed_redirects": 358,
-    "excluded_invalid_or_out_of_window_events": 209,
+    "unattributed_redirects": 371,
+    "excluded_invalid_or_out_of_window_events": 206,
     "conversion_rate_status": "unavailable_no_session_attribution",
     "note": "Search Console query/page totals and redirect request counts are separate datasets with different windows. Requests are not unique people or orders; legacy events may include bots and checks. Conversion rates are unavailable without session attribution and provider order reconciliation."
   }
