@@ -2,8 +2,8 @@
   "version": "2026.02.26",
   "updated_at": "2026-11-12T07:33:51.306501Z",
   "last_run": {
-    "run_at": "2026-12-07T08:47:24.604190Z",
-    "queue_date": "2026-12-07",
+    "run_at": "2026-12-08T11:09:06.738147Z",
+    "queue_date": "2026-12-08",
     "status": "skipped_no_candidates",
     "skip_reason": "no_eligible_candidates_with_min_publish_0",
     "candidate_count": 0,
@@ -16,6 +16,20 @@
     "skipped": []
   },
   "history": [
+    {
+      "run_at": "2026-12-08T11:09:06.738147Z",
+      "queue_date": "2026-12-08",
+      "status": "skipped_no_candidates",
+      "skip_reason": "no_eligible_candidates_with_min_publish_0",
+      "candidate_count": 0,
+      "min_publish": 0,
+      "max_publish": 2,
+      "published_count": 0,
+      "fallback_generated_count": 0,
+      "skipped_count": 0,
+      "published": [],
+      "skipped": []
+    },
     {
       "run_at": "2026-12-07T08:47:24.604190Z",
       "queue_date": "2026-12-07",
@@ -1383,34 +1397,7 @@
         }
       ],
       "skipped": []
-    },
-    {
-      "run_at": "2026-08-06T03:50:09.706860Z",
-      "queue_date": "2026-08-06",
-      "candidate_count": 1,
-      "min_publish": 1,
-      "max_publish": 2,
-      "published_count": 1,
-      "fallback_generated_count": 0,
-      "skipped_count": 0,
-      "published": [
-        {
-          "slug": "model-qwen3-vl-30b-vram-requirements-rtx-3090",
-          "title": "qwen3-vl:30B VRAM Requirements RTX 3090: Hardware Decision Matrix for Local LLM (2026)",
-          "topic_key": "qwen3-vl-30b-vram-requirements-rtx-3090",
-          "score": 3400.0,
-          "source_draft": "content-queue/2026-08-06/01-model-qwen3-vl-30b-vram-requirements-rtx-3090.md",
-          "out_file": "src/content/blog/model-qwen3-vl-30b-vram-requirements-rtx-3090.md",
-          "intent": "hardware",
-          "model_tag": "qwen3-vl:30b",
-          "model_key": "qwen3-vl-30b",
-          "traffic_priority": "benchmark_then_publish",
-          "ollama_updated_label": "",
-          "benchmark_measured_at": ""
-        }
-      ],
-      "skipped": []
     }
   ],
-  "last_run_at": "2026-12-07T08:47:24.604190Z"
+  "last_run_at": "2026-12-08T11:09:06.738147Z"
 }
