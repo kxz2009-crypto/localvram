@@ -1,8 +1,8 @@
 {
   "version": "2026.02.26",
-  "updated_at": "2026-12-07T08:48:46Z",
+  "updated_at": "2026-12-08T11:10:30Z",
   "target_success_rate": 95.0,
-  "reference_time": "2026-12-07T08:48:46Z",
+  "reference_time": "2026-12-08T11:10:30Z",
   "pipeline_slo_met": false,
   "workflow_keys": [
     "weekly_benchmark",
@@ -17,14 +17,14 @@
       "latest_updated_at": "2026-12-03T01:12:29Z",
       "latest_run_id": "47002350396",
       "latest_run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/47002350396",
-      "current_success_streak": 7,
+      "current_success_streak": 6,
       "last_success_at": "2026-12-03T01:12:29Z",
       "last_failure_at": "",
       "windows": {
         "7": {
           "window_days": 7,
-          "window_start": "2026-11-30T08:48:46Z",
-          "window_end": "2026-12-07T08:48:46Z",
+          "window_start": "2026-12-01T11:10:30Z",
+          "window_end": "2026-12-08T11:10:30Z",
           "total_runs": 1,
           "success_runs": 1,
           "failure_runs": 0,
@@ -42,8 +42,8 @@
         },
         "28": {
           "window_days": 28,
-          "window_start": "2026-11-09T08:48:46Z",
-          "window_end": "2026-12-07T08:48:46Z",
+          "window_start": "2026-11-10T11:10:30Z",
+          "window_end": "2026-12-08T11:10:30Z",
           "total_runs": 4,
           "success_runs": 4,
           "failure_runs": 0,
@@ -65,17 +65,17 @@
       "workflow_key": "daily_content",
       "workflow_name": "Daily Content Agent",
       "latest_conclusion": "success",
-      "latest_updated_at": "2026-12-07T08:48:46Z",
-      "latest_run_id": "47783596672",
-      "latest_run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/47783596672",
-      "current_success_streak": 7,
-      "last_success_at": "2026-12-07T08:48:46Z",
+      "latest_updated_at": "2026-12-08T11:10:30Z",
+      "latest_run_id": "48046857615",
+      "latest_run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/48046857615",
+      "current_success_streak": 8,
+      "last_success_at": "2026-12-08T11:10:30Z",
       "last_failure_at": "2026-11-29T07:52:11Z",
       "windows": {
         "7": {
           "window_days": 7,
-          "window_start": "2026-11-30T08:48:46Z",
-          "window_end": "2026-12-07T08:48:46Z",
+          "window_start": "2026-12-01T11:10:30Z",
+          "window_end": "2026-12-08T11:10:30Z",
           "total_runs": 7,
           "success_runs": 7,
           "failure_runs": 0,
@@ -93,26 +93,26 @@
         },
         "28": {
           "window_days": 28,
-          "window_start": "2026-11-09T08:48:46Z",
-          "window_end": "2026-12-07T08:48:46Z",
+          "window_start": "2026-11-10T11:10:30Z",
+          "window_end": "2026-12-08T11:10:30Z",
           "total_runs": 27,
-          "success_runs": 9,
-          "failure_runs": 18,
-          "success_rate": 33.33,
+          "success_runs": 10,
+          "failure_runs": 17,
+          "success_rate": 37.04,
           "target_success_rate": 95.0,
           "slo_met": false,
           "top_failure_class": "daily_content_failed",
-          "top_failure_count": 18,
+          "top_failure_count": 17,
           "top_failure_action": "Inspect daily content agent/review/publish steps and rerun with workflow_dispatch after fixing data quality blockers.",
           "top_failures": [
             {
               "failure_class": "daily_content_failed",
-              "count": 18,
+              "count": 17,
               "action": "Inspect daily content agent/review/publish steps and rerun with workflow_dispatch after fixing data quality blockers."
             }
           ],
           "failure_class_counts": {
-            "daily_content_failed": 18
+            "daily_content_failed": 17
           },
           "excluded_runs_count": 0,
           "excluded_reason_counts": {},
@@ -133,8 +133,8 @@
       "windows": {
         "7": {
           "window_days": 7,
-          "window_start": "2026-11-30T08:48:46Z",
-          "window_end": "2026-12-07T08:48:46Z",
+          "window_start": "2026-12-01T11:10:30Z",
+          "window_end": "2026-12-08T11:10:30Z",
           "total_runs": 1,
           "success_runs": 1,
           "failure_runs": 0,
@@ -152,8 +152,8 @@
         },
         "28": {
           "window_days": 28,
-          "window_start": "2026-11-09T08:48:46Z",
-          "window_end": "2026-12-07T08:48:46Z",
+          "window_start": "2026-11-10T11:10:30Z",
+          "window_end": "2026-12-08T11:10:30Z",
           "total_runs": 4,
           "success_runs": 2,
           "failure_runs": 2,
@@ -182,8 +182,8 @@
   },
   "weekly_report": {
     "window_days": 7,
-    "window_start": "2026-11-30T08:48:46Z",
-    "window_end": "2026-12-07T08:48:46Z",
+    "window_start": "2026-12-01T11:10:30Z",
+    "window_end": "2026-12-08T11:10:30Z",
     "summary_lines": [
       "Weekly Benchmark: 1/1 (100.0%), top failure=none",
       "Daily Content Agent: 7/7 (100.0%), top failure=none",
@@ -192,12 +192,12 @@
   },
   "failure_recommendations": {
     "window_days": 28,
-    "window_start": "2026-11-09T08:48:46Z",
-    "window_end": "2026-12-07T08:48:46Z",
+    "window_start": "2026-11-10T11:10:30Z",
+    "window_end": "2026-12-08T11:10:30Z",
     "global_top_failures": [
       {
         "failure_class": "daily_content_failed",
-        "count": 18,
+        "count": 17,
         "action": "Inspect daily content agent/review/publish steps and rerun with workflow_dispatch after fixing data quality blockers."
       },
       {
@@ -212,7 +212,7 @@
         "workflow_key": "daily_content",
         "workflow_name": "Daily Content Agent",
         "failure_class": "daily_content_failed",
-        "count": 18,
+        "count": 17,
         "action": "Inspect daily content agent/review/publish steps and rerun with workflow_dispatch after fixing data quality blockers."
       },
       {
