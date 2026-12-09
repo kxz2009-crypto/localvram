@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:10:30Z",
+  "updated_at": "2026-12-09T11:54:11Z",
   "workflows": {
     "weekly_benchmark": {
       "workflow_key": "weekly_benchmark",
@@ -30,18 +30,31 @@
     "daily_content": {
       "workflow_key": "daily_content",
       "workflow_name": "Daily Content Agent",
-      "run_id": "48046857615",
-      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/48046857615",
+      "run_id": "48295767734",
+      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/48295767734",
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "head_sha": "27277947008bc876e4ddd6f52ff6616a477f676c",
+      "head_sha": "677831b2d1c2e44ad5a9a98f436417cbeade7bfa",
       "failure_class": "none",
       "failure_detail": "",
-      "updated_at": "2026-12-08T11:10:30Z"
+      "updated_at": "2026-12-09T11:54:11Z"
     }
   },
   "history": [
+    {
+      "workflow_key": "daily_content",
+      "workflow_name": "Daily Content Agent",
+      "run_id": "48295767734",
+      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/48295767734",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "head_sha": "677831b2d1c2e44ad5a9a98f436417cbeade7bfa",
+      "failure_class": "none",
+      "failure_detail": "",
+      "updated_at": "2026-12-09T11:54:11Z"
+    },
     {
       "workflow_key": "daily_content",
       "workflow_name": "Daily Content Agent",
@@ -808,19 +821,6 @@
       "failure_class": "daily_content_failed",
       "failure_detail": "quality-gate.py failed",
       "updated_at": "2026-10-22T05:15:34Z"
-    },
-    {
-      "workflow_key": "publish_benchmark_artifact",
-      "workflow_name": "Publish Benchmark Artifact",
-      "run_id": "39569045937",
-      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/39569045937",
-      "status": "completed",
-      "conclusion": "failure",
-      "event": "workflow_run",
-      "head_sha": "81d3280b5324bd2f71a2a635807546805051fbd2",
-      "failure_class": "publish_workflow_failed",
-      "failure_detail": "",
-      "updated_at": "2026-10-21T08:24:48Z"
     }
   ]
 }
