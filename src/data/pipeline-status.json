@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-09T11:54:11Z",
+  "updated_at": "2026-12-09T15:39:35Z",
   "workflows": {
     "weekly_benchmark": {
       "workflow_key": "weekly_benchmark",
       "workflow_name": "Weekly Benchmark",
-      "run_id": "47002350396",
-      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/47002350396",
+      "run_id": "48327396242",
+      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/48327396242",
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "head_sha": "89f8a0edb9319a99c01dd2253221a37590943e3a",
+      "head_sha": "2683a9e1f51f2869e3cc097410d8fec8db14e4e2",
       "failure_class": "none",
       "failure_detail": "",
-      "updated_at": "2026-12-03T01:12:29Z"
+      "updated_at": "2026-12-09T15:39:21Z"
     },
     "publish_benchmark_artifact": {
       "workflow_key": "publish_benchmark_artifact",
@@ -42,6 +42,19 @@
     }
   },
   "history": [
+    {
+      "workflow_key": "weekly_benchmark",
+      "workflow_name": "Weekly Benchmark",
+      "run_id": "48327396242",
+      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/48327396242",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "head_sha": "2683a9e1f51f2869e3cc097410d8fec8db14e4e2",
+      "failure_class": "none",
+      "failure_detail": "",
+      "updated_at": "2026-12-09T15:39:21Z"
+    },
     {
       "workflow_key": "daily_content",
       "workflow_name": "Daily Content Agent",
@@ -808,19 +821,6 @@
       "failure_class": "daily_content_failed",
       "failure_detail": "quality-gate.py failed",
       "updated_at": "2026-10-23T05:14:07Z"
-    },
-    {
-      "workflow_key": "daily_content",
-      "workflow_name": "Daily Content Agent",
-      "run_id": "39726826603",
-      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/39726826603",
-      "status": "completed",
-      "conclusion": "failure",
-      "event": "schedule",
-      "head_sha": "5809a99f3a6037f455d09419f40ff2cbc3bfa182",
-      "failure_class": "daily_content_failed",
-      "failure_detail": "quality-gate.py failed",
-      "updated_at": "2026-10-22T05:15:34Z"
     }
   ]
 }
