@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:39:35Z",
+  "updated_at": "2026-12-09T15:39:38Z",
   "workflows": {
     "weekly_benchmark": {
       "workflow_key": "weekly_benchmark",
@@ -17,15 +17,15 @@
     "publish_benchmark_artifact": {
       "workflow_key": "publish_benchmark_artifact",
       "workflow_name": "Publish Benchmark Artifact",
-      "run_id": "47009620650",
-      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/47009620650",
+      "run_id": "48339069593",
+      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/48339069593",
       "status": "completed",
       "conclusion": "success",
       "event": "workflow_run",
-      "head_sha": "89f8a0edb9319a99c01dd2253221a37590943e3a",
+      "head_sha": "2683a9e1f51f2869e3cc097410d8fec8db14e4e2",
       "failure_class": "none",
       "failure_detail": "",
-      "updated_at": "2026-12-03T01:12:43Z"
+      "updated_at": "2026-12-09T15:39:38Z"
     },
     "daily_content": {
       "workflow_key": "daily_content",
@@ -42,6 +42,19 @@
     }
   },
   "history": [
+    {
+      "workflow_key": "publish_benchmark_artifact",
+      "workflow_name": "Publish Benchmark Artifact",
+      "run_id": "48339069593",
+      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/48339069593",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_run",
+      "head_sha": "2683a9e1f51f2869e3cc097410d8fec8db14e4e2",
+      "failure_class": "none",
+      "failure_detail": "",
+      "updated_at": "2026-12-09T15:39:38Z"
+    },
     {
       "workflow_key": "weekly_benchmark",
       "workflow_name": "Weekly Benchmark",
@@ -808,19 +821,6 @@
       "failure_class": "daily_content_failed",
       "failure_detail": "quality-gate.py failed",
       "updated_at": "2026-10-24T04:56:31Z"
-    },
-    {
-      "workflow_key": "daily_content",
-      "workflow_name": "Daily Content Agent",
-      "run_id": "39904484189",
-      "run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/39904484189",
-      "status": "completed",
-      "conclusion": "failure",
-      "event": "schedule",
-      "head_sha": "71197d6e47cde7ce36a03a7e05a607f0ebcb3f14",
-      "failure_class": "daily_content_failed",
-      "failure_detail": "quality-gate.py failed",
-      "updated_at": "2026-10-23T05:14:07Z"
     }
   ]
 }
