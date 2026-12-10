@@ -2,8 +2,8 @@
   "version": "2026.02.26",
   "updated_at": "2026-11-12T07:33:51.306501Z",
   "last_run": {
-    "run_at": "2026-12-09T11:52:29.090764Z",
-    "queue_date": "2026-12-09",
+    "run_at": "2026-12-10T14:45:30.904140Z",
+    "queue_date": "2026-12-10",
     "status": "skipped_no_candidates",
     "skip_reason": "no_eligible_candidates_with_min_publish_0",
     "candidate_count": 0,
@@ -16,6 +16,20 @@
     "skipped": []
   },
   "history": [
+    {
+      "run_at": "2026-12-10T14:45:30.904140Z",
+      "queue_date": "2026-12-10",
+      "status": "skipped_no_candidates",
+      "skip_reason": "no_eligible_candidates_with_min_publish_0",
+      "candidate_count": 0,
+      "min_publish": 0,
+      "max_publish": 2,
+      "published_count": 0,
+      "fallback_generated_count": 0,
+      "skipped_count": 0,
+      "published": [],
+      "skipped": []
+    },
     {
       "run_at": "2026-12-09T11:52:29.090764Z",
       "queue_date": "2026-12-09",
@@ -1362,34 +1376,7 @@
         }
       ],
       "skipped": []
-    },
-    {
-      "run_at": "2026-08-08T02:28:16.695171Z",
-      "queue_date": "2026-08-08",
-      "candidate_count": 1,
-      "min_publish": 1,
-      "max_publish": 2,
-      "published_count": 1,
-      "fallback_generated_count": 0,
-      "skipped_count": 0,
-      "published": [
-        {
-          "slug": "en-models",
-          "title": "ai83090: Setup, Validation, and Scaling Playbook (2026)",
-          "topic_key": "ai83090",
-          "score": 210.0,
-          "source_draft": "content-queue/2026-08-08/01-en-models.md",
-          "out_file": "src/content/blog/en-models.md",
-          "intent": "guide",
-          "model_tag": "",
-          "model_key": "",
-          "traffic_priority": "",
-          "ollama_updated_label": "",
-          "benchmark_measured_at": ""
-        }
-      ],
-      "skipped": []
     }
   ],
-  "last_run_at": "2026-12-09T11:52:29.090764Z"
+  "last_run_at": "2026-12-10T14:45:30.904140Z"
 }

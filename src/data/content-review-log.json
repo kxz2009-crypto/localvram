@@ -1,9 +1,9 @@
 {
   "version": "2026.02.26",
-  "updated_at": "2026-12-09T11:52:29.013040Z",
+  "updated_at": "2026-12-10T14:45:30.850814Z",
   "last_run": {
-    "run_at": "2026-12-09T11:52:29.013040Z",
-    "queue_date": "2026-12-09",
+    "run_at": "2026-12-10T14:45:30.850814Z",
+    "queue_date": "2026-12-10",
     "reviewed_count": 0,
     "auto_approved_count": 0,
     "pending_manual_review_count": 0,
@@ -13,6 +13,17 @@
     "items": []
   },
   "history": [
+    {
+      "run_at": "2026-12-10T14:45:30.850814Z",
+      "queue_date": "2026-12-10",
+      "reviewed_count": 0,
+      "auto_approved_count": 0,
+      "pending_manual_review_count": 0,
+      "rejected_manual_count": 0,
+      "high_risk_count": 0,
+      "risk_flag_counts": {},
+      "items": []
+    },
     {
       "run_at": "2026-12-09T11:52:29.013040Z",
       "queue_date": "2026-12-09",
@@ -928,32 +939,6 @@
       "high_risk_count": 0,
       "risk_flag_counts": {},
       "items": []
-    },
-    {
-      "run_at": "2026-08-08T02:28:16.632349Z",
-      "queue_date": "2026-08-08",
-      "reviewed_count": 1,
-      "auto_approved_count": 1,
-      "pending_manual_review_count": 0,
-      "rejected_manual_count": 0,
-      "high_risk_count": 0,
-      "risk_flag_counts": {},
-      "items": [
-        {
-          "draft": "content-queue/2026-08-08/01-en-models.md",
-          "slug": "en-models",
-          "score": 210.0,
-          "status_before": "draft",
-          "status_after": "approved_auto",
-          "word_count": 615,
-          "risk_flags": [],
-          "similarity": {
-            "score": 0.7879,
-            "topic_score": 0.0556,
-            "slug": "model-qwen3-vl-30b-vram-requirements-rtx-3090"
-          }
-        }
-      ]
     }
   ]
 }
