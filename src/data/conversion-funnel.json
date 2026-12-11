@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-10T14:47:02.470635Z",
+  "generated_at": "2026-12-11T15:37:21.772369Z",
   "window_days": 30,
-  "window_start": "2026-11-10T14:47:02.470635Z",
-  "window_end": "2026-12-10T14:47:02.470635Z",
+  "window_start": "2026-11-11T15:37:21.772369Z",
+  "window_end": "2026-12-11T15:37:21.772369Z",
   "sources": {
     "search_console_file": "src/data/search-console-keywords.json",
     "affiliate_events_file": "src/data/affiliate-click-events.json",
     "search_console_window": {
-      "start_date": "2026-11-07",
-      "end_date": "2026-12-04",
+      "start_date": "2026-11-13",
+      "end_date": "2026-12-10",
       "days": 28
     },
-    "search_console_updated_at": "2026-12-04T13:42:35Z"
+    "search_console_updated_at": "2026-12-10T16:58:24Z"
   },
   "funnel": {
     "organic_search_clicks": 0,
     "decision_page_clicks": 0,
-    "affiliate_redirect_clicks": 444,
-    "cloud_redirect_clicks": 199,
-    "hardware_redirect_clicks": 245,
+    "affiliate_redirect_clicks": 450,
+    "cloud_redirect_clicks": 202,
+    "hardware_redirect_clicks": 248,
     "search_to_affiliate_pct": null,
     "search_to_cloud_pct": null,
     "affiliate_to_cloud_pct": null,
-    "cloud_share_of_redirects_pct": 44.82
+    "cloud_share_of_redirects_pct": 44.89
   },
   "breakdown": {
     "providers": [
       {
         "provider": "amazon",
-        "clicks": 245,
-        "share_pct": 55.18
+        "clicks": 248,
+        "share_pct": 55.11
       },
       {
         "provider": "runpod",
-        "clicks": 122,
-        "share_pct": 27.48
+        "clicks": 124,
+        "share_pct": 27.56
       },
       {
         "provider": "vast",
-        "clicks": 77,
-        "share_pct": 17.34
+        "clicks": 78,
+        "share_pct": 17.33
       }
     ],
     "routes": [
       {
         "route": "/recommends/rtx-3090-24gb",
-        "clicks": 154,
-        "share_pct": 34.68
+        "clicks": 156,
+        "share_pct": 34.67
       },
       {
         "route": "/go/runpod",
-        "clicks": 122,
-        "share_pct": 27.48
+        "clicks": 124,
+        "share_pct": 27.56
       },
       {
         "route": "/go/vast",
-        "clicks": 77,
-        "share_pct": 17.34
+        "clicks": 78,
+        "share_pct": 17.33
       },
       {
         "route": "/recommends/rtx-4090-24gb",
-        "clicks": 35,
-        "share_pct": 7.88
+        "clicks": 36,
+        "share_pct": 8.0
       },
       {
         "route": "/recommends/atx3-1000w-psu",
         "clicks": 28,
-        "share_pct": 6.31
+        "share_pct": 6.22
       },
       {
         "route": "/recommends/high-airflow-case",
         "clicks": 28,
-        "share_pct": 6.31
+        "share_pct": 6.22
       }
     ],
     "source_pages": [
       {
         "page": "unknown",
-        "clicks": 394
+        "clicks": 401
       },
       {
         "page": "/",
-        "clicks": 38
+        "clicks": 37
       },
       {
         "page": "/go/runpod",
@@ -135,6 +135,11 @@
         "share_pct": 0.0
       },
       {
+        "landing": "/en/models/gemma3-27b-q5/",
+        "clicks": 0,
+        "share_pct": 0.0
+      },
+      {
         "landing": "/en/models/",
         "clicks": 0,
         "share_pct": 0.0
@@ -180,7 +185,17 @@
         "share_pct": 0.0
       },
       {
+        "landing": "/es/",
+        "clicks": 0,
+        "share_pct": 0.0
+      },
+      {
         "landing": "/fr/multimodal/",
+        "clicks": 0,
+        "share_pct": 0.0
+      },
+      {
+        "landing": "/fr/tools/quantization-blind-test/",
         "clicks": 0,
         "share_pct": 0.0
       },
@@ -193,31 +208,16 @@
         "landing": "/fr/",
         "clicks": 0,
         "share_pct": 0.0
-      },
-      {
-        "landing": "/fr/tools/vram-calculator/",
-        "clicks": 0,
-        "share_pct": 0.0
-      },
-      {
-        "landing": "/hi/models/qwen-14b-q4/",
-        "clicks": 0,
-        "share_pct": 0.0
-      },
-      {
-        "landing": "/hi/models/nemotron3-33b-fp16/",
-        "clicks": 0,
-        "share_pct": 0.0
       }
     ]
   },
   "data_quality": {
-    "search_console_items": 60,
-    "affiliate_event_items_total": 628,
-    "affiliate_event_items_in_window": 444,
+    "search_console_items": 67,
+    "affiliate_event_items_total": 637,
+    "affiliate_event_items_in_window": 450,
     "has_affiliate_event_feed": true,
-    "unattributed_redirects": 394,
-    "excluded_invalid_or_out_of_window_events": 184,
+    "unattributed_redirects": 401,
+    "excluded_invalid_or_out_of_window_events": 187,
     "conversion_rate_status": "unavailable_no_session_attribution",
     "note": "Search Console query/page totals and redirect request counts are separate datasets with different windows. Requests are not unique people or orders; legacy events may include bots and checks. Conversion rates are unavailable without session attribution and provider order reconciliation."
   }
