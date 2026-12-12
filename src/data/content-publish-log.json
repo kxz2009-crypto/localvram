@@ -2,20 +2,44 @@
   "version": "2026.02.26",
   "updated_at": "2026-11-12T07:33:51.306501Z",
   "last_run": {
-    "run_at": "2026-12-11T15:35:51.971938Z",
-    "queue_date": "2026-12-11",
-    "status": "skipped_no_candidates",
-    "skip_reason": "no_eligible_candidates_with_min_publish_0",
-    "candidate_count": 0,
+    "run_at": "2026-12-12T14:59:46.590273Z",
+    "queue_date": "2026-12-12",
+    "status": "skipped_all_filtered",
+    "skip_reason": "all_candidates_skipped_with_min_publish_0",
+    "candidate_count": 1,
     "min_publish": 0,
     "max_publish": 2,
     "published_count": 0,
     "fallback_generated_count": 0,
-    "skipped_count": 0,
+    "skipped_count": 1,
     "published": [],
-    "skipped": []
+    "skipped": [
+      {
+        "draft": "content-queue/2026-12-12/01-q4-vs-q8-quality-loss-ollama-guide.md",
+        "reason": "similar_slug:q4-vs-q8-quality-loss-ollama"
+      }
+    ]
   },
   "history": [
+    {
+      "run_at": "2026-12-12T14:59:46.590273Z",
+      "queue_date": "2026-12-12",
+      "status": "skipped_all_filtered",
+      "skip_reason": "all_candidates_skipped_with_min_publish_0",
+      "candidate_count": 1,
+      "min_publish": 0,
+      "max_publish": 2,
+      "published_count": 0,
+      "fallback_generated_count": 0,
+      "skipped_count": 1,
+      "published": [],
+      "skipped": [
+        {
+          "draft": "content-queue/2026-12-12/01-q4-vs-q8-quality-loss-ollama-guide.md",
+          "reason": "similar_slug:q4-vs-q8-quality-loss-ollama"
+        }
+      ]
+    },
     {
       "run_at": "2026-12-11T15:35:51.971938Z",
       "queue_date": "2026-12-11",
@@ -1346,29 +1370,7 @@
         }
       ],
       "skipped": []
-    },
-    {
-      "run_at": "2026-08-10T02:41:16.745672Z",
-      "queue_date": "2026-08-10",
-      "candidate_count": 0,
-      "min_publish": 1,
-      "max_publish": 2,
-      "published_count": 1,
-      "fallback_generated_count": 1,
-      "skipped_count": 0,
-      "published": [
-        {
-          "slug": "daily-local-llm-benchmark-snapshot-2026-08-10",
-          "title": "Today's Local LLM Pick: qwen3:8b on RTX 3090 (2026)",
-          "topic_key": "daily-benchmark-fallback-2026-08-10-daily-local-llm-benchmark-snapshot-2026-08-10",
-          "score": 120.0,
-          "source_draft": "system:fallback-daily-generator",
-          "out_file": "src/content/blog/daily-local-llm-benchmark-snapshot-2026-08-10.md",
-          "intent": "benchmark"
-        }
-      ],
-      "skipped": []
     }
   ],
-  "last_run_at": "2026-12-11T15:35:51.971938Z"
+  "last_run_at": "2026-12-12T14:59:46.590273Z"
 }
