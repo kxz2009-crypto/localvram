@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T15:01:13.679026Z",
+  "generated_at": "2026-12-13T13:46:25.006260Z",
   "window_days": 30,
-  "window_start": "2026-11-12T15:01:13.679026Z",
-  "window_end": "2026-12-12T15:01:13.679026Z",
+  "window_start": "2026-11-13T13:46:25.006260Z",
+  "window_end": "2026-12-13T13:46:25.006260Z",
   "sources": {
     "search_console_file": "src/data/search-console-keywords.json",
     "affiliate_events_file": "src/data/affiliate-click-events.json",
@@ -16,88 +16,88 @@
   "funnel": {
     "organic_search_clicks": 0,
     "decision_page_clicks": 0,
-    "affiliate_redirect_clicks": 449,
-    "cloud_redirect_clicks": 200,
-    "hardware_redirect_clicks": 249,
+    "affiliate_redirect_clicks": 459,
+    "cloud_redirect_clicks": 203,
+    "hardware_redirect_clicks": 256,
     "search_to_affiliate_pct": null,
     "search_to_cloud_pct": null,
     "affiliate_to_cloud_pct": null,
-    "cloud_share_of_redirects_pct": 44.54
+    "cloud_share_of_redirects_pct": 44.23
   },
   "breakdown": {
     "providers": [
       {
         "provider": "amazon",
-        "clicks": 249,
-        "share_pct": 55.46
+        "clicks": 256,
+        "share_pct": 55.77
       },
       {
         "provider": "runpod",
-        "clicks": 124,
-        "share_pct": 27.62
+        "clicks": 125,
+        "share_pct": 27.23
       },
       {
         "provider": "vast",
-        "clicks": 76,
-        "share_pct": 16.93
+        "clicks": 78,
+        "share_pct": 16.99
       }
     ],
     "routes": [
       {
         "route": "/recommends/rtx-3090-24gb",
-        "clicks": 156,
-        "share_pct": 34.74
+        "clicks": 159,
+        "share_pct": 34.64
       },
       {
         "route": "/go/runpod",
-        "clicks": 124,
-        "share_pct": 27.62
+        "clicks": 125,
+        "share_pct": 27.23
       },
       {
         "route": "/go/vast",
-        "clicks": 76,
-        "share_pct": 16.93
+        "clicks": 78,
+        "share_pct": 16.99
       },
       {
         "route": "/recommends/rtx-4090-24gb",
-        "clicks": 37,
-        "share_pct": 8.24
+        "clicks": 39,
+        "share_pct": 8.5
       },
       {
         "route": "/recommends/atx3-1000w-psu",
-        "clicks": 28,
-        "share_pct": 6.24
+        "clicks": 29,
+        "share_pct": 6.32
       },
       {
         "route": "/recommends/high-airflow-case",
-        "clicks": 28,
-        "share_pct": 6.24
+        "clicks": 29,
+        "share_pct": 6.32
       }
     ],
     "source_pages": [
       {
         "page": "unknown",
-        "clicks": 403
+        "clicks": 411
       },
       {
         "page": "/",
-        "clicks": 35
+        "clicks": 36
       },
       {
-        "page": "/en/models/qwen3-coder-480b-q4",
-        "clicks": 3
+        "page": "/en/affiliate/hardware-upgrade/",
+        "clicks": 5
       },
       {
         "page": "/go/runpod",
         "clicks": 2
       },
       {
-        "page": "/en/affiliate/hardware-upgrade/",
+        "page": "/recommends/rtx-3090-24gb",
         "clicks": 2
       },
       {
-        "page": "/recommends/rtx-3090-24gb",
-        "clicks": 2
+        "page": "/en/blog/16gb-vram-model-selection-guide/",
+        "clicks": 1
       },
       {
         "page": "/recommends/rtx-4090-24gb",
@@ -213,11 +213,11 @@
   },
   "data_quality": {
     "search_console_items": 67,
-    "affiliate_event_items_total": 631,
-    "affiliate_event_items_in_window": 449,
+    "affiliate_event_items_total": 637,
+    "affiliate_event_items_in_window": 459,
     "has_affiliate_event_feed": true,
-    "unattributed_redirects": 403,
-    "excluded_invalid_or_out_of_window_events": 182,
+    "unattributed_redirects": 411,
+    "excluded_invalid_or_out_of_window_events": 178,
     "conversion_rate_status": "unavailable_no_session_attribution",
     "note": "Search Console query/page totals and redirect request counts are separate datasets with different windows. Requests are not unique people or orders; legacy events may include bots and checks. Conversion rates are unavailable without session attribution and provider order reconciliation."
   }
