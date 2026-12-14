@@ -2,8 +2,8 @@
   "version": "2026.02.26",
   "updated_at": "2026-11-12T07:33:51.306501Z",
   "last_run": {
-    "run_at": "2026-12-13T13:44:58.756781Z",
-    "queue_date": "2026-12-13",
+    "run_at": "2026-12-14T14:44:10.609333Z",
+    "queue_date": "2026-12-14",
     "status": "skipped_no_candidates",
     "skip_reason": "no_eligible_candidates_with_min_publish_0",
     "candidate_count": 0,
@@ -16,6 +16,20 @@
     "skipped": []
   },
   "history": [
+    {
+      "run_at": "2026-12-14T14:44:10.609333Z",
+      "queue_date": "2026-12-14",
+      "status": "skipped_no_candidates",
+      "skip_reason": "no_eligible_candidates_with_min_publish_0",
+      "candidate_count": 0,
+      "min_publish": 0,
+      "max_publish": 2,
+      "published_count": 0,
+      "fallback_generated_count": 0,
+      "skipped_count": 0,
+      "published": [],
+      "skipped": []
+    },
     {
       "run_at": "2026-12-13T13:44:58.756781Z",
       "queue_date": "2026-12-13",
@@ -1335,29 +1349,7 @@
         }
       ],
       "skipped": []
-    },
-    {
-      "run_at": "2026-08-12T03:04:39.530358Z",
-      "queue_date": "2026-08-12",
-      "candidate_count": 0,
-      "min_publish": 1,
-      "max_publish": 2,
-      "published_count": 1,
-      "fallback_generated_count": 1,
-      "skipped_count": 0,
-      "published": [
-        {
-          "slug": "daily-local-llm-benchmark-snapshot-2026-08-12",
-          "title": "Today's Local LLM Pick: deepseek-r1:14b on RTX 3090 (2026)",
-          "topic_key": "daily-benchmark-fallback-2026-08-12-daily-local-llm-benchmark-snapshot-2026-08-12",
-          "score": 120.0,
-          "source_draft": "system:fallback-daily-generator",
-          "out_file": "src/content/blog/daily-local-llm-benchmark-snapshot-2026-08-12.md",
-          "intent": "benchmark"
-        }
-      ],
-      "skipped": []
     }
   ],
-  "last_run_at": "2026-12-13T13:44:58.756781Z"
+  "last_run_at": "2026-12-14T14:44:10.609333Z"
 }
