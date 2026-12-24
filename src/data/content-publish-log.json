@@ -2,8 +2,8 @@
   "version": "2026.02.26",
   "updated_at": "2026-11-12T07:33:51.306501Z",
   "last_run": {
-    "run_at": "2026-12-23T06:24:49.985046Z",
-    "queue_date": "2026-12-23",
+    "run_at": "2026-12-24T06:35:06.943032Z",
+    "queue_date": "2026-12-24",
     "status": "skipped_no_candidates",
     "skip_reason": "no_eligible_candidates_with_min_publish_0",
     "candidate_count": 0,
@@ -16,6 +16,20 @@
     "skipped": []
   },
   "history": [
+    {
+      "run_at": "2026-12-24T06:35:06.943032Z",
+      "queue_date": "2026-12-24",
+      "status": "skipped_no_candidates",
+      "skip_reason": "no_eligible_candidates_with_min_publish_0",
+      "candidate_count": 0,
+      "min_publish": 0,
+      "max_publish": 2,
+      "published_count": 0,
+      "fallback_generated_count": 0,
+      "skipped_count": 0,
+      "published": [],
+      "skipped": []
+    },
     {
       "run_at": "2026-12-23T06:24:49.985046Z",
       "queue_date": "2026-12-23",
@@ -1250,34 +1264,7 @@
         }
       ],
       "skipped": []
-    },
-    {
-      "run_at": "2026-08-22T01:58:10.357937Z",
-      "queue_date": "2026-08-22",
-      "candidate_count": 1,
-      "min_publish": 1,
-      "max_publish": 2,
-      "published_count": 1,
-      "fallback_generated_count": 1,
-      "skipped_count": 1,
-      "published": [
-        {
-          "slug": "daily-local-llm-benchmark-snapshot-2026-08-22",
-          "title": "Today's Local LLM Pick: mistral-small:22b on RTX 3090 (2026)",
-          "topic_key": "daily-benchmark-fallback-2026-08-22-daily-local-llm-benchmark-snapshot-2026-08-22",
-          "score": 120.0,
-          "source_draft": "system:fallback-daily-generator",
-          "out_file": "src/content/blog/daily-local-llm-benchmark-snapshot-2026-08-22.md",
-          "intent": "benchmark"
-        }
-      ],
-      "skipped": [
-        {
-          "draft": "content-queue/2026-08-22/01-ru-blog-still-the-vram-king-rtx-3090-2026.md",
-          "reason": "similar_slug:still-the-vram-king-rtx-3090-2026"
-        }
-      ]
     }
   ],
-  "last_run_at": "2026-12-23T06:24:49.985046Z"
+  "last_run_at": "2026-12-24T06:35:06.943032Z"
 }
