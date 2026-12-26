@@ -1,21 +1,75 @@
 {
   "version": "2026.02.26",
-  "updated_at": "2026-11-12T07:33:51.306501Z",
+  "updated_at": "2026-12-26T06:29:09.756649Z",
   "last_run": {
-    "run_at": "2026-12-25T06:47:45.987497Z",
-    "queue_date": "2026-12-25",
-    "status": "skipped_no_candidates",
-    "skip_reason": "no_eligible_candidates_with_min_publish_0",
-    "candidate_count": 0,
+    "run_at": "2026-12-26T06:29:09.756649Z",
+    "queue_date": "2026-12-26",
+    "status": "published",
+    "skip_reason": "",
+    "candidate_count": 2,
     "min_publish": 0,
     "max_publish": 2,
-    "published_count": 0,
+    "published_count": 1,
     "fallback_generated_count": 0,
-    "skipped_count": 0,
-    "published": [],
-    "skipped": []
+    "skipped_count": 1,
+    "published": [
+      {
+        "slug": "en",
+        "title": "ほかには？: Practical Local LLM Implementation Guide (2026)",
+        "topic_key": "untitled",
+        "score": 270.0,
+        "source_draft": "content-queue/2026-12-26/01-en.md",
+        "out_file": "src/content/blog/en.md",
+        "intent": "guide",
+        "model_tag": "",
+        "model_key": "",
+        "traffic_priority": "",
+        "ollama_updated_label": "",
+        "benchmark_measured_at": ""
+      }
+    ],
+    "skipped": [
+      {
+        "draft": "content-queue/2026-12-26/02-en-guides-best-coding-models.md",
+        "reason": "similar_slug:en"
+      }
+    ]
   },
   "history": [
+    {
+      "run_at": "2026-12-26T06:29:09.756649Z",
+      "queue_date": "2026-12-26",
+      "status": "published",
+      "skip_reason": "",
+      "candidate_count": 2,
+      "min_publish": 0,
+      "max_publish": 2,
+      "published_count": 1,
+      "fallback_generated_count": 0,
+      "skipped_count": 1,
+      "published": [
+        {
+          "slug": "en",
+          "title": "ほかには？: Practical Local LLM Implementation Guide (2026)",
+          "topic_key": "untitled",
+          "score": 270.0,
+          "source_draft": "content-queue/2026-12-26/01-en.md",
+          "out_file": "src/content/blog/en.md",
+          "intent": "guide",
+          "model_tag": "",
+          "model_key": "",
+          "traffic_priority": "",
+          "ollama_updated_label": "",
+          "benchmark_measured_at": ""
+        }
+      ],
+      "skipped": [
+        {
+          "draft": "content-queue/2026-12-26/02-en-guides-best-coding-models.md",
+          "reason": "similar_slug:en"
+        }
+      ]
+    },
     {
       "run_at": "2026-12-25T06:47:45.987497Z",
       "queue_date": "2026-12-25",
@@ -1234,29 +1288,7 @@
         }
       ],
       "skipped": []
-    },
-    {
-      "run_at": "2026-08-24T02:07:49.047034Z",
-      "queue_date": "2026-08-24",
-      "candidate_count": 0,
-      "min_publish": 1,
-      "max_publish": 2,
-      "published_count": 1,
-      "fallback_generated_count": 1,
-      "skipped_count": 0,
-      "published": [
-        {
-          "slug": "daily-local-llm-benchmark-snapshot-2026-08-24",
-          "title": "Today's Local LLM Pick: qwen2.5-coder:32b on RTX 3090 (2026)",
-          "topic_key": "daily-benchmark-fallback-2026-08-24-daily-local-llm-benchmark-snapshot-2026-08-24",
-          "score": 120.0,
-          "source_draft": "system:fallback-daily-generator",
-          "out_file": "src/content/blog/daily-local-llm-benchmark-snapshot-2026-08-24.md",
-          "intent": "benchmark"
-        }
-      ],
-      "skipped": []
     }
   ],
-  "last_run_at": "2026-12-25T06:47:45.987497Z"
+  "last_run_at": "2026-12-26T06:29:09.756649Z"
 }
