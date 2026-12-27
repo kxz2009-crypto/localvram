@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T06:30:54.211048Z",
+  "generated_at": "2026-12-27T06:21:18.216070Z",
   "window_days": 30,
-  "window_start": "2026-11-26T06:30:54.211048Z",
-  "window_end": "2026-12-26T06:30:54.211048Z",
+  "window_start": "2026-11-27T06:21:18.216070Z",
+  "window_end": "2026-12-27T06:21:18.216070Z",
   "sources": {
     "search_console_file": "src/data/search-console-keywords.json",
     "affiliate_events_file": "src/data/affiliate-click-events.json",
@@ -16,72 +16,72 @@
   "funnel": {
     "organic_search_clicks": 5,
     "decision_page_clicks": 3,
-    "affiliate_redirect_clicks": 477,
+    "affiliate_redirect_clicks": 476,
     "cloud_redirect_clicks": 207,
-    "hardware_redirect_clicks": 270,
+    "hardware_redirect_clicks": 269,
     "search_to_affiliate_pct": null,
     "search_to_cloud_pct": null,
     "affiliate_to_cloud_pct": null,
-    "cloud_share_of_redirects_pct": 43.4
+    "cloud_share_of_redirects_pct": 43.49
   },
   "breakdown": {
     "providers": [
       {
         "provider": "amazon",
-        "clicks": 270,
-        "share_pct": 56.6
+        "clicks": 269,
+        "share_pct": 56.51
       },
       {
         "provider": "runpod",
-        "clicks": 129,
-        "share_pct": 27.04
+        "clicks": 128,
+        "share_pct": 26.89
       },
       {
         "provider": "vast",
-        "clicks": 78,
-        "share_pct": 16.35
+        "clicks": 79,
+        "share_pct": 16.6
       }
     ],
     "routes": [
       {
         "route": "/recommends/rtx-3090-24gb",
-        "clicks": 170,
-        "share_pct": 35.64
+        "clicks": 169,
+        "share_pct": 35.5
       },
       {
         "route": "/go/runpod",
-        "clicks": 129,
-        "share_pct": 27.04
+        "clicks": 128,
+        "share_pct": 26.89
       },
       {
         "route": "/go/vast",
-        "clicks": 78,
-        "share_pct": 16.35
+        "clicks": 79,
+        "share_pct": 16.6
       },
       {
         "route": "/recommends/rtx-4090-24gb",
         "clicks": 42,
-        "share_pct": 8.81
+        "share_pct": 8.82
       },
       {
         "route": "/recommends/atx3-1000w-psu",
         "clicks": 29,
-        "share_pct": 6.08
+        "share_pct": 6.09
       },
       {
         "route": "/recommends/high-airflow-case",
         "clicks": 29,
-        "share_pct": 6.08
+        "share_pct": 6.09
       }
     ],
     "source_pages": [
       {
         "page": "unknown",
-        "clicks": 437
+        "clicks": 438
       },
       {
         "page": "/",
-        "clicks": 31
+        "clicks": 30
       },
       {
         "page": "/en/affiliate/hardware-upgrade/",
@@ -97,10 +97,6 @@
       },
       {
         "page": "/go/runpod",
-        "clicks": 1
-      },
-      {
-        "page": "/recommends/rtx-3090-24gb",
         "clicks": 1
       }
     ],
@@ -209,11 +205,11 @@
   },
   "data_quality": {
     "search_console_items": 441,
-    "affiliate_event_items_total": 698,
-    "affiliate_event_items_in_window": 477,
+    "affiliate_event_items_total": 699,
+    "affiliate_event_items_in_window": 476,
     "has_affiliate_event_feed": true,
-    "unattributed_redirects": 437,
-    "excluded_invalid_or_out_of_window_events": 221,
+    "unattributed_redirects": 438,
+    "excluded_invalid_or_out_of_window_events": 223,
     "conversion_rate_status": "unavailable_no_session_attribution",
     "note": "Search Console query/page totals and redirect request counts are separate datasets with different windows. Requests are not unique people or orders; legacy events may include bots and checks. Conversion rates are unavailable without session attribution and provider order reconciliation."
   }
