@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25T09:11:35Z",
+  "updated_at": "2026-12-28T09:57:38Z",
   "source": "google-search-console-api",
   "site_url": "sc-domain:localvram.com",
   "window": {
-    "start_date": "2026-11-28",
-    "end_date": "2026-12-25",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-28",
     "days": 28
   },
   "locales": [
@@ -72,6 +72,16 @@
       "locale": "ar"
     },
     {
+      "keyword": "ollama llama 3 8b memory requirements",
+      "query": "ollama llama 3 8b memory requirements",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 43.0,
+      "landing": "/ar/models/llama33-70b-q8/",
+      "locale": "ar"
+    },
+    {
       "keyword": "qwen3 32b vram requirements",
       "query": "qwen3 32b vram requirements",
       "clicks": 0,
@@ -89,16 +99,6 @@
       "ctr": 1.0,
       "position": 23.0,
       "landing": "/ar/models/qwen3-8b-q4/",
-      "locale": "ar"
-    },
-    {
-      "keyword": "18gb vram",
-      "query": "18gb vram",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 66.0,
-      "landing": "/ar/models/zephyr-7b-fp16/",
       "locale": "ar"
     },
     {
@@ -132,13 +132,33 @@
       "locale": "ar"
     },
     {
+      "keyword": "local ram",
+      "query": "local ram",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 2.0,
+      "landing": "/ar/",
+      "locale": "ar"
+    },
+    {
       "keyword": "ollama llama 3 8b memory requirements",
       "query": "ollama llama 3 8b memory requirements",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
-      "position": 19.0,
-      "landing": "/ar/models/llama33-70b-q8/",
+      "position": 49.0,
+      "landing": "/ar/models/llama3-8b-q4/",
+      "locale": "ar"
+    },
+    {
+      "keyword": "qwen 4 0.5b",
+      "query": "qwen 4 0.5b",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 10.0,
+      "landing": "/ar/models/qwen-05b-q4/",
       "locale": "ar"
     },
     {
@@ -159,16 +179,6 @@
       "ctr": 0.0,
       "position": 15.0,
       "landing": "/ar/models/qwen3-vl-32b-q8/",
-      "locale": "ar"
-    },
-    {
-      "keyword": "qwen3 4b requirements",
-      "query": "qwen3 4b requirements",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 11.0,
-      "landing": "/ar/models/qwen3-4b-q8/",
       "locale": "ar"
     },
     {
@@ -212,22 +222,12 @@
       "locale": "ar"
     },
     {
-      "keyword": "vram test",
-      "query": "vram test",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0.0,
-      "position": 10.0,
-      "landing": "/de/tools/vram-calculator/",
-      "locale": "de"
-    },
-    {
       "keyword": "rtx 3090 vram",
       "query": "rtx 3090 vram",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0.0,
-      "position": 12.44,
+      "position": 12.75,
       "landing": "/de/hardware/verified-3090/",
       "locale": "de"
     },
@@ -235,9 +235,9 @@
       "keyword": "3090 vram",
       "query": "3090 vram",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0.0,
-      "position": 15.5,
+      "position": 16.57,
       "landing": "/de/hardware/verified-3090/",
       "locale": "de"
     },
@@ -255,30 +255,50 @@
       "keyword": "3090 24gb vram",
       "query": "3090 24gb vram",
       "clicks": 0,
+      "impressions": 5,
+      "ctr": 0.0,
+      "position": 12.0,
+      "landing": "/de/hardware/verified-3090/",
+      "locale": "de"
+    },
+    {
+      "keyword": "qwen 4 14b",
+      "query": "qwen 4 14b",
+      "clicks": 0,
       "impressions": 4,
       "ctr": 0.0,
-      "position": 12.5,
-      "landing": "/de/hardware/verified-3090/",
+      "position": 7.5,
+      "landing": "/de/models/qwen-14b-q4/",
       "locale": "de"
     },
     {
       "keyword": "rtx 3090 mit 24 gb vram",
       "query": "rtx 3090 mit 24 gb vram",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 11.0,
+      "position": 11.25,
       "landing": "/de/hardware/verified-3090/",
       "locale": "de"
     },
     {
-      "keyword": "vramtest",
-      "query": "vramtest",
+      "keyword": "vram test",
+      "query": "vram test",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0.0,
+      "position": 12.0,
+      "landing": "/de/tools/vram-calculator/",
+      "locale": "de"
+    },
+    {
+      "keyword": "rtx 3090 (24 gb vram)",
+      "query": "rtx 3090 (24 gb vram)",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0.0,
-      "position": 5.0,
-      "landing": "/de/tools/vram-calculator/",
+      "position": 10.67,
+      "landing": "/de/hardware/verified-3090/",
       "locale": "de"
     },
     {
@@ -322,16 +342,6 @@
       "locale": "de"
     },
     {
-      "keyword": "qwen 4 14b",
-      "query": "qwen 4 14b",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 7.5,
-      "landing": "/de/models/qwen-14b-q4/",
-      "locale": "de"
-    },
-    {
       "keyword": "rtx 3090 vram speed",
       "query": "rtx 3090 vram speed",
       "clicks": 0,
@@ -348,6 +358,16 @@
       "impressions": 2,
       "ctr": 0.0,
       "position": 22.5,
+      "landing": "/de/tools/vram-calculator/",
+      "locale": "de"
+    },
+    {
+      "keyword": "vramtest",
+      "query": "vramtest",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 4.5,
       "landing": "/de/tools/vram-calculator/",
       "locale": "de"
     },
@@ -429,6 +449,26 @@
       "ctr": 0.0,
       "position": 11.0,
       "landing": "/de/",
+      "locale": "de"
+    },
+    {
+      "keyword": "gtx 3090 vram",
+      "query": "gtx 3090 vram",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 24.0,
+      "landing": "/de/hardware/verified-3090/",
+      "locale": "de"
+    },
+    {
+      "keyword": "how much vram does 3090 have",
+      "query": "how much vram does 3090 have",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 20.0,
+      "landing": "/de/hardware/verified-3090/",
       "locale": "de"
     },
     {
@@ -572,16 +612,6 @@
       "locale": "de"
     },
     {
-      "keyword": "rtx 3090 (24 gb vram)",
-      "query": "rtx 3090 (24 gb vram)",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 10.0,
-      "landing": "/de/hardware/verified-3090/",
-      "locale": "de"
-    },
-    {
       "keyword": "rtx 3090 (24gb vram",
       "query": "rtx 3090 (24gb vram",
       "clicks": 0,
@@ -612,6 +642,16 @@
       "locale": "de"
     },
     {
+      "keyword": "rtx 3090 24gb vram",
+      "query": "rtx 3090 24gb vram",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 11.0,
+      "landing": "/de/hardware/verified-3090/",
+      "locale": "de"
+    },
+    {
       "keyword": "rtx 3090 benchmark",
       "query": "rtx 3090 benchmark",
       "clicks": 0,
@@ -628,16 +668,6 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 8.0,
-      "landing": "/de/tools/vram-calculator/",
-      "locale": "de"
-    },
-    {
-      "keyword": "v ram test",
-      "query": "v ram test",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 9.0,
       "landing": "/de/tools/vram-calculator/",
       "locale": "de"
     },
@@ -692,16 +722,6 @@
       "locale": "de"
     },
     {
-      "keyword": "vram test software",
-      "query": "vram test software",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 10.0,
-      "landing": "/de/tools/vram-calculator/",
-      "locale": "de"
-    },
-    {
       "keyword": "vram tester",
       "query": "vram tester",
       "clicks": 0,
@@ -735,9 +755,9 @@
       "keyword": "best ollama model for coding",
       "query": "best ollama model for coding",
       "clicks": 1,
-      "impressions": 53,
-      "ctr": 0.0189,
-      "position": 10.77,
+      "impressions": 66,
+      "ctr": 0.0152,
+      "position": 11.47,
       "landing": "/en/guides/best-coding-models/",
       "locale": "en"
     },
@@ -745,29 +765,29 @@
       "keyword": "llm vram calculator",
       "query": "llm vram calculator",
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 30,
       "ctr": 0.0,
-      "position": 4.84,
+      "position": 4.9,
       "landing": "/en/",
-      "locale": "en"
-    },
-    {
-      "keyword": "ollama best coding model",
-      "query": "ollama best coding model",
-      "clicks": 0,
-      "impressions": 19,
-      "ctr": 0.0,
-      "position": 12.11,
-      "landing": "/en/guides/best-coding-models/",
       "locale": "en"
     },
     {
       "keyword": "best local coding model",
       "query": "best local coding model",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 23,
       "ctr": 0.0,
-      "position": 41.88,
+      "position": 44.87,
+      "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "ollama best coding model",
+      "query": "ollama best coding model",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0.0,
+      "position": 11.17,
       "landing": "/en/guides/best-coding-models/",
       "locale": "en"
     },
@@ -775,9 +795,9 @@
       "keyword": "best ollama models for coding",
       "query": "best ollama models for coding",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 18,
       "ctr": 0.0,
-      "position": 9.47,
+      "position": 11.17,
       "landing": "/en/guides/best-coding-models/",
       "locale": "en"
     },
@@ -785,10 +805,30 @@
       "keyword": "best llm for rag",
       "query": "best llm for rag",
       "clicks": 0,
+      "impressions": 14,
+      "ctr": 0.0,
+      "position": 60.79,
+      "landing": "/en/guides/best-rag-models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "cloud roi calculator",
+      "query": "cloud roi calculator",
+      "clicks": 0,
       "impressions": 12,
       "ctr": 0.0,
-      "position": 60.25,
-      "landing": "/en/guides/best-rag-models/",
+      "position": 63.58,
+      "landing": "/en/tools/roi-calculator/",
+      "locale": "en"
+    },
+    {
+      "keyword": "ollama best model for coding",
+      "query": "ollama best model for coding",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0.0,
+      "position": 11.42,
+      "landing": "/en/guides/best-coding-models/",
       "locale": "en"
     },
     {
@@ -805,29 +845,9 @@
       "keyword": "ollama best models",
       "query": "ollama best models",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0.0,
-      "position": 14.9,
-      "landing": "/en/guides/best-coding-models/",
-      "locale": "en"
-    },
-    {
-      "keyword": "cloud roi calculator",
-      "query": "cloud roi calculator",
-      "clicks": 0,
-      "impressions": 9,
-      "ctr": 0.0,
-      "position": 62.67,
-      "landing": "/en/tools/roi-calculator/",
-      "locale": "en"
-    },
-    {
-      "keyword": "ollama best model for coding",
-      "query": "ollama best model for coding",
-      "clicks": 0,
-      "impressions": 9,
-      "ctr": 0.0,
-      "position": 7.11,
+      "position": 14.27,
       "landing": "/en/guides/best-coding-models/",
       "locale": "en"
     },
@@ -835,9 +855,9 @@
       "keyword": "best ollama model",
       "query": "best ollama model",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 10,
       "ctr": 0.0,
-      "position": 15.38,
+      "position": 18.9,
       "landing": "/en/guides/best-coding-models/",
       "locale": "en"
     },
@@ -845,40 +865,60 @@
       "keyword": "best ollama models",
       "query": "best ollama models",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 10,
       "ctr": 0.0,
-      "position": 35.0,
+      "position": 36.8,
       "landing": "/en/guides/best-coding-models/",
-      "locale": "en"
-    },
-    {
-      "keyword": "shadeform api instances types gpu_type rtx pro 6000",
-      "query": "shadeform api instances types gpu_type rtx pro 6000",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0.0,
-      "position": 74.86,
-      "landing": "/en/affiliate/cloud-gpu/",
       "locale": "en"
     },
     {
       "keyword": "cuda out of memory",
       "query": "cuda out of memory",
       "clicks": 0,
+      "impressions": 9,
+      "ctr": 0.0,
+      "position": 51.0,
+      "landing": "/en/errors/cuda-out-of-memory/",
+      "locale": "en"
+    },
+    {
+      "keyword": "best llama breeds for developers",
+      "query": "best llama breeds for developers",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0.0,
+      "position": 9.0,
+      "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "ollama best coding models",
+      "query": "ollama best coding models",
+      "clicks": 0,
       "impressions": 6,
       "ctr": 0.0,
-      "position": 49.33,
-      "landing": "/en/errors/cuda-out-of-memory/",
+      "position": 6.83,
+      "landing": "/en/guides/best-coding-models/",
       "locale": "en"
     },
     {
       "keyword": "ollama best models for coding",
       "query": "ollama best models for coding",
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 5.25,
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 5.8,
       "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "3090vram",
+      "query": "3090vram",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0.0,
+      "position": 8.75,
+      "landing": "/en/hardware/verified-3090/",
       "locale": "en"
     },
     {
@@ -889,16 +929,6 @@
       "ctr": 0.0,
       "position": 35.25,
       "landing": "/en/hardware/apple-silicon-llm-guide/",
-      "locale": "en"
-    },
-    {
-      "keyword": "best llama breeds for developers",
-      "query": "best llama breeds for developers",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0.0,
-      "position": 8.5,
-      "landing": "/en/guides/best-coding-models/",
       "locale": "en"
     },
     {
@@ -942,16 +972,6 @@
       "locale": "en"
     },
     {
-      "keyword": "ollama vram",
-      "query": "ollama vram",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0.0,
-      "position": 11.25,
-      "landing": "/en/models/",
-      "locale": "en"
-    },
-    {
       "keyword": "ollama vram requirements",
       "query": "ollama vram requirements",
       "clicks": 0,
@@ -962,16 +982,6 @@
       "locale": "en"
     },
     {
-      "keyword": "3090vram",
-      "query": "3090vram",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0.0,
-      "position": 8.67,
-      "landing": "/en/hardware/verified-3090/",
-      "locale": "en"
-    },
-    {
       "keyword": "best local llm 24gb vram 2026",
       "query": "best local llm 24gb vram 2026",
       "clicks": 0,
@@ -979,16 +989,6 @@
       "ctr": 0.0,
       "position": 8.0,
       "landing": "/en/blog/best-24gb-vram-models-2026/",
-      "locale": "en"
-    },
-    {
-      "keyword": "best local llm for 16gb vram",
-      "query": "best local llm for 16gb vram",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0.0,
-      "position": 7.67,
-      "landing": "/en/blog/16gb-vram-model-selection-guide/",
       "locale": "en"
     },
     {
@@ -1032,13 +1032,13 @@
       "locale": "en"
     },
     {
-      "keyword": "ollama best coding models",
-      "query": "ollama best coding models",
+      "keyword": "is the 3090 still good in 2026",
+      "query": "is the 3090 still good in 2026",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0.0,
-      "position": 7.0,
-      "landing": "/en/guides/best-coding-models/",
+      "position": 27.67,
+      "landing": "/en/blog/still-the-vram-king-rtx-3090-2026/",
       "locale": "en"
     },
     {
@@ -1049,26 +1049,6 @@
       "ctr": 0.0,
       "position": 9.33,
       "landing": "/en/tools/vram-calculator/",
-      "locale": "en"
-    },
-    {
-      "keyword": "rtx 3090 llm performance",
-      "query": "rtx 3090 llm performance",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0.0,
-      "position": 5.33,
-      "landing": "/en/hardware/verified-3090/",
-      "locale": "en"
-    },
-    {
-      "keyword": "3090 vram",
-      "query": "3090 vram",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 10.0,
-      "landing": "/en/hardware/verified-3090/",
       "locale": "en"
     },
     {
@@ -1102,6 +1082,16 @@
       "locale": "en"
     },
     {
+      "keyword": "best local llm for 16gb vram",
+      "query": "best local llm for 16gb vram",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 8.5,
+      "landing": "/en/blog/16gb-vram-model-selection-guide/",
+      "locale": "en"
+    },
+    {
       "keyword": "best local llm for 24gb vram",
       "query": "best local llm for 24gb vram",
       "clicks": 0,
@@ -1118,6 +1108,16 @@
       "impressions": 2,
       "ctr": 0.0,
       "position": 58.5,
+      "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "best local ollama models",
+      "query": "best local ollama models",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 29.5,
       "landing": "/en/guides/best-coding-models/",
       "locale": "en"
     },
@@ -1142,6 +1142,16 @@
       "locale": "en"
     },
     {
+      "keyword": "best ollama coding models",
+      "query": "best ollama coding models",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 9.0,
+      "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
       "keyword": "best ollama local model for coding",
       "query": "best ollama local model for coding",
       "clicks": 0,
@@ -1149,6 +1159,36 @@
       "ctr": 0.0,
       "position": 5.0,
       "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "best ollama models for coding 2026",
+      "query": "best ollama models for coding 2026",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 24.0,
+      "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "best ollama models for coding locally",
+      "query": "best ollama models for coding locally",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 7.0,
+      "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "deepseek coder 6.7b",
+      "query": "deepseek coder 6.7b",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 9.0,
+      "landing": "/en/models/deepseek-coder-67b-q5/",
       "locale": "en"
     },
     {
@@ -1162,13 +1202,13 @@
       "locale": "en"
     },
     {
-      "keyword": "is the 3090 still good in 2026",
-      "query": "is the 3090 still good in 2026",
+      "keyword": "llama 3 70b requirements",
+      "query": "llama 3 70b requirements",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0.0,
-      "position": 27.5,
-      "landing": "/en/blog/still-the-vram-king-rtx-3090-2026/",
+      "position": 9.5,
+      "landing": "/en/models/llama3-70b-q8/",
       "locale": "en"
     },
     {
@@ -1202,6 +1242,16 @@
       "locale": "en"
     },
     {
+      "keyword": "ollama best model",
+      "query": "ollama best model",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 8.0,
+      "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
       "keyword": "ollama models for coding",
       "query": "ollama models for coding",
       "clicks": 0,
@@ -1212,23 +1262,13 @@
       "locale": "en"
     },
     {
-      "keyword": "rtx 390",
-      "query": "rtx 390",
+      "keyword": "ollama vram",
+      "query": "ollama vram",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0.0,
-      "position": 3.0,
+      "position": 11.5,
       "landing": "/en/models/",
-      "locale": "en"
-    },
-    {
-      "keyword": "rtx 4090 llm",
-      "query": "rtx 4090 llm",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 15.5,
-      "landing": "/en/blog/rtx4090-vs-rtx3090-for-local-llm/",
       "locale": "en"
     },
     {
@@ -1239,16 +1279,6 @@
       "ctr": 1.0,
       "position": 3.0,
       "landing": "/en/",
-      "locale": "en"
-    },
-    {
-      "keyword": "16gb vram coding model",
-      "query": "16gb vram coding model",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 67.0,
-      "landing": "/en/blog/16gb-vram-model-selection-guide/",
       "locale": "en"
     },
     {
@@ -1289,6 +1319,16 @@
       "ctr": 0.0,
       "position": 5.0,
       "landing": "/en/models/qwen-32b-q5/",
+      "locale": "en"
+    },
+    {
+      "keyword": "3090 vram",
+      "query": "3090 vram",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 9.0,
+      "landing": "/en/hardware/verified-3090/",
       "locale": "en"
     },
     {
@@ -1402,6 +1442,16 @@
       "locale": "en"
     },
     {
+      "keyword": "best ai model to run on 16gb vram",
+      "query": "best ai model to run on 16gb vram",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 7.0,
+      "landing": "/en/blog/16gb-vram-model-selection-guide/",
+      "locale": "en"
+    },
+    {
       "keyword": "best coding llm for 12gb vram",
       "query": "best coding llm for 12gb vram",
       "clicks": 0,
@@ -1502,6 +1552,26 @@
       "locale": "en"
     },
     {
+      "keyword": "best local coding model ollama",
+      "query": "best local coding model ollama",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 6.0,
+      "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "best local llm 16gb vram",
+      "query": "best local llm 16gb vram",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 39.0,
+      "landing": "/en/blog/16gb-vram-model-selection-guide/",
+      "locale": "en"
+    },
+    {
       "keyword": "best local llm 16gb vram 2026",
       "query": "best local llm 16gb vram 2026",
       "clicks": 0,
@@ -1552,16 +1622,6 @@
       "locale": "en"
     },
     {
-      "keyword": "best local model for 16gb vram",
-      "query": "best local model for 16gb vram",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 6.0,
-      "landing": "/en/blog/16gb-vram-model-selection-guide/",
-      "locale": "en"
-    },
-    {
       "keyword": "best local model for rag",
       "query": "best local model for rag",
       "clicks": 0,
@@ -1608,16 +1668,6 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 7.0,
-      "landing": "/en/guides/best-coding-models/",
-      "locale": "en"
-    },
-    {
-      "keyword": "best local ollama models",
-      "query": "best local ollama models",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 52.0,
       "landing": "/en/guides/best-coding-models/",
       "locale": "en"
     },
@@ -1712,16 +1762,6 @@
       "locale": "en"
     },
     {
-      "keyword": "best ollama coding models",
-      "query": "best ollama coding models",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 7.0,
-      "landing": "/en/guides/best-coding-models/",
-      "locale": "en"
-    },
-    {
       "keyword": "best ollama model for 16gb vram",
       "query": "best ollama model for 16gb vram",
       "clicks": 0,
@@ -1738,26 +1778,6 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 46.0,
-      "landing": "/en/guides/best-coding-models/",
-      "locale": "en"
-    },
-    {
-      "keyword": "best ollama models for coding 2026",
-      "query": "best ollama models for coding 2026",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 14.0,
-      "landing": "/en/guides/best-coding-models/",
-      "locale": "en"
-    },
-    {
-      "keyword": "best ollama models for coding locally",
-      "query": "best ollama models for coding locally",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 6.0,
       "landing": "/en/guides/best-coding-models/",
       "locale": "en"
     },
@@ -1849,6 +1869,16 @@
       "ctr": 0.0,
       "position": 6.0,
       "landing": "/en/models/deepseek-coder-v2-16b-fp16/",
+      "locale": "en"
+    },
+    {
+      "keyword": "does gpt-oss-20b q4_0 work on an npu?",
+      "query": "does gpt-oss-20b q4_0 work on an npu?",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 11.0,
+      "landing": "/en/models/gpt-oss-20b-q4/",
       "locale": "en"
     },
     {
@@ -1992,16 +2022,6 @@
       "locale": "en"
     },
     {
-      "keyword": "llama 3 70b requirements",
-      "query": "llama 3 70b requirements",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 8.0,
-      "landing": "/en/models/llama3-70b-q8/",
-      "locale": "en"
-    },
-    {
       "keyword": "llama 3.1 vs qwen 3.5",
       "query": "llama 3.1 vs qwen 3.5",
       "clicks": 0,
@@ -2042,6 +2062,16 @@
       "locale": "en"
     },
     {
+      "keyword": "local llm 16gb",
+      "query": "local llm 16gb",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 9.0,
+      "landing": "/en/blog/16gb-vram-model-selection-guide/",
+      "locale": "en"
+    },
+    {
       "keyword": "lowram",
       "query": "lowram",
       "clicks": 0,
@@ -2059,6 +2089,36 @@
       "ctr": 0.0,
       "position": 5.0,
       "landing": "/en/models/deepseek-coder-33b-q8/",
+      "locale": "en"
+    },
+    {
+      "keyword": "modelos ollama según ram",
+      "query": "modelos ollama según ram",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 46.0,
+      "landing": "/en/models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "nemotron3:33b",
+      "query": "nemotron3:33b",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 7.0,
+      "landing": "/en/models/nemotron3-33b-q4/",
+      "locale": "en"
+    },
+    {
+      "keyword": "ollama 16gb vram",
+      "query": "ollama 16gb vram",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 8.0,
+      "landing": "/en/blog/16gb-vram-model-selection-guide/",
       "locale": "en"
     },
     {
@@ -2099,6 +2159,46 @@
       "ctr": 0.0,
       "position": 5.0,
       "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "ollama best model for coding 2026",
+      "query": "ollama best model for coding 2026",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 27.0,
+      "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "ollama coding models",
+      "query": "ollama coding models",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 49.0,
+      "landing": "/en/guides/best-coding-models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "ollama llama 3 8b memory requirements",
+      "query": "ollama llama 3 8b memory requirements",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 73.0,
+      "landing": "/en/models/",
+      "locale": "en"
+    },
+    {
+      "keyword": "ollama llama 3 8b memory requirements",
+      "query": "ollama llama 3 8b memory requirements",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 55.0,
+      "landing": "/en/models/llama3-70b-q8/",
       "locale": "en"
     },
     {
@@ -2159,6 +2259,26 @@
       "ctr": 0.0,
       "position": 50.0,
       "landing": "/en/benchmarks/",
+      "locale": "en"
+    },
+    {
+      "keyword": "pc requiremnts",
+      "query": "pc requiremnts",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 6.0,
+      "landing": "/en/models/qwen3-vl-32b-q4/",
+      "locale": "en"
+    },
+    {
+      "keyword": "q4 vs q8 quantization",
+      "query": "q4 vs q8 quantization",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 7.0,
+      "landing": "/en/blog/q4-vs-q8-quality-loss-ollama/",
       "locale": "en"
     },
     {
@@ -2227,108 +2347,8 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
-      "position": 4.0,
-      "landing": "/en/models/",
-      "locale": "en"
-    },
-    {
-      "keyword": "rtx 3090 64gb ram",
-      "query": "rtx 3090 64gb ram",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 7.0,
-      "landing": "/en/models/",
-      "locale": "en"
-    },
-    {
-      "keyword": "rtx 3090 llm",
-      "query": "rtx 3090 llm",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 8.0,
-      "landing": "/en/hardware/verified-3090/",
-      "locale": "en"
-    },
-    {
-      "keyword": "rtx 3090 vram",
-      "query": "rtx 3090 vram",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 11.0,
-      "landing": "/en/hardware/verified-3090/",
-      "locale": "en"
-    },
-    {
-      "keyword": "site.ollama.com library qwen3.5 9b 27b",
-      "query": "site.ollama.com library qwen3.5 9b 27b",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 18.0,
-      "landing": "/en/models/",
-      "locale": "en"
-    },
-    {
-      "keyword": "smollm2 1.7b ram requirements",
-      "query": "smollm2 1.7b ram requirements",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
       "position": 5.0,
-      "landing": "/en/models/smollm2-17b-q8/",
-      "locale": "en"
-    },
-    {
-      "keyword": "the best ollama model for coding",
-      "query": "the best ollama model for coding",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 8.0,
-      "landing": "/en/guides/best-coding-models/",
-      "locale": "en"
-    },
-    {
-      "keyword": "vram",
-      "query": "vram",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 2.0,
-      "landing": "/en/models/qwen3-vl-2b-q8/",
-      "locale": "en"
-    },
-    {
-      "keyword": "vram 16gb ai",
-      "query": "vram 16gb ai",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 3.0,
-      "landing": "/en/blog/16gb-vram-model-selection-guide/",
-      "locale": "en"
-    },
-    {
-      "keyword": "vram 24",
-      "query": "vram 24",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 16.0,
-      "landing": "/en/hardware/24gb-vram-models/",
-      "locale": "en"
-    },
-    {
-      "keyword": "vram 2gb",
-      "query": "vram 2gb",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 7.0,
-      "landing": "/en/guides/best-coding-models/",
+      "landing": "/en/blog/still-the-vram-king-rtx-3090-2026/",
       "locale": "en"
     },
     {
@@ -2339,6 +2359,16 @@
       "ctr": 0.0,
       "position": 18.5,
       "landing": "/es/models/deepseek-r1-15b-fp16/",
+      "locale": "es"
+    },
+    {
+      "keyword": "¿cuánta vram necesito para modelos de ia locales?",
+      "query": "¿cuánta vram necesito para modelos de ia locales?",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0.0,
+      "position": 8.33,
+      "landing": "/es/blog/16gb-vram-model-selection-guide/",
       "locale": "es"
     },
     {
@@ -2362,6 +2392,16 @@
       "locale": "es"
     },
     {
+      "keyword": "locam.vx",
+      "query": "locam.vx",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 1.0,
+      "landing": "/es/",
+      "locale": "es"
+    },
+    {
       "keyword": "vram online",
       "query": "vram online",
       "clicks": 0,
@@ -2369,26 +2409,6 @@
       "ctr": 0.0,
       "position": 6.5,
       "landing": "/es/",
-      "locale": "es"
-    },
-    {
-      "keyword": "¿cuánta vram necesito para modelos de ia locales?",
-      "query": "¿cuánta vram necesito para modelos de ia locales?",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 8.5,
-      "landing": "/es/blog/16gb-vram-model-selection-guide/",
-      "locale": "es"
-    },
-    {
-      "keyword": "3090 48gb vram",
-      "query": "3090 48gb vram",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 56.0,
-      "landing": "/es/hardware/verified-3090/",
       "locale": "es"
     },
     {
@@ -2442,13 +2462,13 @@
       "locale": "es"
     },
     {
-      "keyword": "llama 3 4b",
-      "query": "llama 3 4b",
+      "keyword": "hardware upgrading",
+      "query": "hardware upgrading",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
-      "position": 52.0,
-      "landing": "/es/models/gemma3-4b-q8/",
+      "position": 9.0,
+      "landing": "/es/affiliate/hardware-upgrade/",
       "locale": "es"
     },
     {
@@ -2545,9 +2565,9 @@
       "keyword": "apple silicon llm",
       "query": "apple silicon llm",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0.0,
-      "position": 24.6,
+      "position": 24.67,
       "landing": "/fr/hardware/apple-silicon-llm-guide/",
       "locale": "fr"
     },
@@ -2592,16 +2612,6 @@
       "locale": "fr"
     },
     {
-      "keyword": "vram",
-      "query": "vram",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0.0,
-      "position": 10.0,
-      "landing": "/fr/tools/vram-calculator/",
-      "locale": "fr"
-    },
-    {
       "keyword": "cuda out of memory",
       "query": "cuda out of memory",
       "clicks": 0,
@@ -2622,16 +2632,6 @@
       "locale": "fr"
     },
     {
-      "keyword": "hub multimodal",
-      "query": "hub multimodal",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 9.5,
-      "landing": "/fr/multimodal/",
-      "locale": "fr"
-    },
-    {
       "keyword": "llama 3.2 3b ram requirements",
       "query": "llama 3.2 3b ram requirements",
       "clicks": 0,
@@ -2639,6 +2639,16 @@
       "ctr": 0.0,
       "position": 42.0,
       "landing": "/fr/models/llama32-3b-q4/",
+      "locale": "fr"
+    },
+    {
+      "keyword": "ollama vs vllm",
+      "query": "ollama vs vllm",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 60.0,
+      "landing": "/fr/guides/ollama-vs-vllm-vram/",
       "locale": "fr"
     },
     {
@@ -2662,16 +2672,6 @@
       "locale": "fr"
     },
     {
-      "keyword": "qwen 4 vram",
-      "query": "qwen 4 vram",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 8.5,
-      "landing": "/fr/models/qwen-4b-q4/",
-      "locale": "fr"
-    },
-    {
       "keyword": "qwen3 32b vram requirements",
       "query": "qwen3 32b vram requirements",
       "clicks": 0,
@@ -2679,6 +2679,16 @@
       "ctr": 0.0,
       "position": 15.5,
       "landing": "/fr/models/qwen3-32b-q8/",
+      "locale": "fr"
+    },
+    {
+      "keyword": "vram",
+      "query": "vram",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 10.0,
+      "landing": "/fr/tools/vram-calculator/",
       "locale": "fr"
     },
     {
@@ -2732,6 +2742,16 @@
       "locale": "fr"
     },
     {
+      "keyword": "hub multimodal",
+      "query": "hub multimodal",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 10.0,
+      "landing": "/fr/multimodal/",
+      "locale": "fr"
+    },
+    {
       "keyword": "localllm",
       "query": "localllm",
       "clicks": 0,
@@ -2769,6 +2789,26 @@
       "ctr": 0.0,
       "position": 54.0,
       "landing": "/fr/tools/quantization-blind-test/",
+      "locale": "fr"
+    },
+    {
+      "keyword": "qwen 1.8b",
+      "query": "qwen 1.8b",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 7.0,
+      "landing": "/fr/models/qwen-18b-q8/",
+      "locale": "fr"
+    },
+    {
+      "keyword": "qwen 4 vram",
+      "query": "qwen 4 vram",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 10.0,
+      "landing": "/fr/models/qwen-4b-q4/",
       "locale": "fr"
     },
     {
@@ -2812,16 +2852,6 @@
       "locale": "fr"
     },
     {
-      "keyword": "test vram gpu",
-      "query": "test vram gpu",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 10.0,
-      "landing": "/fr/",
-      "locale": "fr"
-    },
-    {
       "keyword": "v-ram",
       "query": "v-ram",
       "clicks": 0,
@@ -2829,6 +2859,16 @@
       "ctr": 0.0,
       "position": 55.0,
       "landing": "/fr/tools/vram-calculator/",
+      "locale": "fr"
+    },
+    {
+      "keyword": "vllm vs ollama",
+      "query": "vllm vs ollama",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 69.0,
+      "landing": "/fr/guides/ollama-vs-vllm-vram/",
       "locale": "fr"
     },
     {
@@ -2862,12 +2902,22 @@
       "locale": "fr"
     },
     {
+      "keyword": "what is teh size",
+      "query": "what is teh size",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 6.0,
+      "landing": "/fr/models/granite31-moe-1b-q4/",
+      "locale": "fr"
+    },
+    {
       "keyword": "qwen 14b q4",
       "query": "qwen 14b q4",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 11,
       "ctr": 0.0,
-      "position": 6.5,
+      "position": 6.55,
       "landing": "/hi/models/qwen-14b-q4/",
       "locale": "hi"
     },
@@ -2889,6 +2939,36 @@
       "ctr": 0.0,
       "position": 5.0,
       "landing": "/hi/models/qwen-14b-q4/",
+      "locale": "hi"
+    },
+    {
+      "keyword": "50gb vram",
+      "query": "50gb vram",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 1.0,
+      "landing": "/hi/models/qwen-72b-q5/",
+      "locale": "hi"
+    },
+    {
+      "keyword": "ollama llama 3 8b memory requirements",
+      "query": "ollama llama 3 8b memory requirements",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 77.0,
+      "landing": "/hi/models/qwen3-embedding-8b-q8/",
+      "locale": "hi"
+    },
+    {
+      "keyword": "qwen 3.6 35b ram requirements",
+      "query": "qwen 3.6 35b ram requirements",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 29.0,
+      "landing": "/hi/models/qwen36-35b-q5/",
       "locale": "hi"
     },
     {
@@ -2915,9 +2995,9 @@
       "keyword": "deepseek r1 model sizes and ram requirements",
       "query": "deepseek r1 model sizes and ram requirements",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 9,
       "ctr": 0.0,
-      "position": 20.4,
+      "position": 19.78,
       "landing": "/id/models/deepseek-r1-15b-fp16/",
       "locale": "id"
     },
@@ -2929,36 +3009,6 @@
       "ctr": 0.0,
       "position": 21.67,
       "landing": "/id/models/deepseek-r1-15b-fp16/",
-      "locale": "id"
-    },
-    {
-      "keyword": "deepseek r1 vram requirements",
-      "query": "deepseek r1 vram requirements",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 9.0,
-      "landing": "/id/models/deepseek-r1-15b-fp16/",
-      "locale": "id"
-    },
-    {
-      "keyword": "qwen 4 vram",
-      "query": "qwen 4 vram",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 9.5,
-      "landing": "/id/models/qwen-4b-q4/",
-      "locale": "id"
-    },
-    {
-      "keyword": "qwen 4 vram requirements",
-      "query": "qwen 4 vram requirements",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 8.5,
-      "landing": "/id/models/qwen-4b-q4/",
       "locale": "id"
     },
     {
@@ -2992,6 +3042,36 @@
       "locale": "id"
     },
     {
+      "keyword": "deepseek r1 vram requirements",
+      "query": "deepseek r1 vram requirements",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 8.0,
+      "landing": "/id/models/deepseek-r1-15b-fp16/",
+      "locale": "id"
+    },
+    {
+      "keyword": "qwen 14b q4",
+      "query": "qwen 14b q4",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 7.0,
+      "landing": "/id/models/qwen-14b-q4/",
+      "locale": "id"
+    },
+    {
+      "keyword": "qwen 3.6 35b ram requirements",
+      "query": "qwen 3.6 35b ram requirements",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 28.0,
+      "landing": "/id/models/qwen36-35b-q8/",
+      "locale": "id"
+    },
+    {
       "keyword": "qwen 32b vram",
       "query": "qwen 32b vram",
       "clicks": 0,
@@ -3002,12 +3082,22 @@
       "locale": "id"
     },
     {
-      "keyword": "qwen 4 ram requirements",
-      "query": "qwen 4 ram requirements",
+      "keyword": "qwen 4 vram",
+      "query": "qwen 4 vram",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
-      "position": 4.0,
+      "position": 9.0,
+      "landing": "/id/models/qwen-4b-q4/",
+      "locale": "id"
+    },
+    {
+      "keyword": "qwen 4 vram requirements",
+      "query": "qwen 4 vram requirements",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 10.0,
       "landing": "/id/models/qwen-4b-q4/",
       "locale": "id"
     },
@@ -3042,16 +3132,6 @@
       "locale": "id"
     },
     {
-      "keyword": "データ 鮮度",
-      "query": "データ 鮮度",
-      "clicks": 0,
-      "impressions": 24,
-      "ctr": 0.0,
-      "position": 24.79,
-      "landing": "/ja/status/data-freshness/",
-      "locale": "ja"
-    },
-    {
       "keyword": "\"アップルシリコン\"",
       "query": "\"アップルシリコン\"",
       "clicks": 0,
@@ -3062,12 +3142,22 @@
       "locale": "ja"
     },
     {
+      "keyword": "データ 鮮度",
+      "query": "データ 鮮度",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0.0,
+      "position": 27.06,
+      "landing": "/ja/status/data-freshness/",
+      "locale": "ja"
+    },
+    {
       "keyword": "データ鮮度",
       "query": "データ鮮度",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 18,
       "ctr": 0.0,
-      "position": 39.2,
+      "position": 43.44,
       "landing": "/ja/status/data-freshness/",
       "locale": "ja"
     },
@@ -3075,9 +3165,9 @@
       "keyword": "3090 vram",
       "query": "3090 vram",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 10,
       "ctr": 0.0,
-      "position": 9.08,
+      "position": 10.1,
       "landing": "/ja/blog/still-the-vram-king-rtx-3090-2026/",
       "locale": "ja"
     },
@@ -3085,9 +3175,9 @@
       "keyword": "cuda out of memory",
       "query": "cuda out of memory",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0.0,
-      "position": 29.8,
+      "position": 28.33,
       "landing": "/ja/errors/cuda-out-of-memory/",
       "locale": "ja"
     },
@@ -3102,16 +3192,6 @@
       "locale": "ja"
     },
     {
-      "keyword": "データの鮮度",
-      "query": "データの鮮度",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0.0,
-      "position": 24.75,
-      "landing": "/ja/status/data-freshness/",
-      "locale": "ja"
-    },
-    {
       "keyword": "rtx3090 vram",
       "query": "rtx3090 vram",
       "clicks": 0,
@@ -3119,6 +3199,16 @@
       "ctr": 0.0,
       "position": 8.67,
       "landing": "/ja/blog/still-the-vram-king-rtx-3090-2026/",
+      "locale": "ja"
+    },
+    {
+      "keyword": "データの鮮度",
+      "query": "データの鮮度",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0.0,
+      "position": 26.33,
+      "landing": "/ja/status/data-freshness/",
       "locale": "ja"
     },
     {
@@ -3212,16 +3302,6 @@
       "locale": "ja"
     },
     {
-      "keyword": "qwen 4 vram requirements",
-      "query": "qwen 4 vram requirements",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 11.0,
-      "landing": "/ja/models/qwen-4b-q4/",
-      "locale": "ja"
-    },
-    {
       "keyword": "qwen3-8b",
       "query": "qwen3-8b",
       "clicks": 0,
@@ -3275,19 +3355,29 @@
       "keyword": "데이터 신선도",
       "query": "데이터 신선도",
       "clicks": 0,
-      "impressions": 38,
+      "impressions": 36,
       "ctr": 0.0,
-      "position": 14.05,
+      "position": 13.78,
       "landing": "/ko/status/data-freshness/",
+      "locale": "ko"
+    },
+    {
+      "keyword": "qwen4 14b",
+      "query": "qwen4 14b",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0.0,
+      "position": 5.5,
+      "landing": "/ko/models/qwen-14b-q4/",
       "locale": "ko"
     },
     {
       "keyword": "3090 vram",
       "query": "3090 vram",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 9.8,
+      "position": 9.5,
       "landing": "/ko/hardware/verified-3090/",
       "locale": "ko"
     },
@@ -3312,26 +3402,6 @@
       "locale": "ko"
     },
     {
-      "keyword": "qwen 4 4b",
-      "query": "qwen 4 4b",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0.0,
-      "position": 7.0,
-      "landing": "/ko/models/qwen-4b-q4/",
-      "locale": "ko"
-    },
-    {
-      "keyword": "qwen4 14b",
-      "query": "qwen4 14b",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0.0,
-      "position": 5.75,
-      "landing": "/ko/models/qwen-14b-q4/",
-      "locale": "ko"
-    },
-    {
       "keyword": "rtx 3090 vram",
       "query": "rtx 3090 vram",
       "clicks": 0,
@@ -3352,13 +3422,13 @@
       "locale": "ko"
     },
     {
-      "keyword": "ollama 16gb vram",
-      "query": "ollama 16gb vram",
+      "keyword": "qwen 4 4b",
+      "query": "qwen 4 4b",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0.0,
-      "position": 9.0,
-      "landing": "/ko/hardware/16gb-vram-models/",
+      "position": 7.0,
+      "landing": "/ko/models/qwen-4b-q4/",
       "locale": "ko"
     },
     {
@@ -3367,7 +3437,7 @@
       "clicks": 0,
       "impressions": 2,
       "ctr": 0.0,
-      "position": 6.0,
+      "position": 7.0,
       "landing": "/ko/models/qwen3-14b-q4/",
       "locale": "ko"
     },
@@ -3469,16 +3539,6 @@
       "ctr": 0.0,
       "position": 19.0,
       "landing": "/ko/errors/cuda-out-of-memory/",
-      "locale": "ko"
-    },
-    {
-      "keyword": "data freshness",
-      "query": "data freshness",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 15.0,
-      "landing": "/ko/status/data-freshness/",
       "locale": "ko"
     },
     {
@@ -3619,16 +3679,6 @@
       "ctr": 0.0,
       "position": 8.0,
       "landing": "/ko/blog/",
-      "locale": "ko"
-    },
-    {
-      "keyword": "nvidia 3090 vram",
-      "query": "nvidia 3090 vram",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 19.0,
-      "landing": "/ko/hardware/verified-3090/",
       "locale": "ko"
     },
     {
@@ -3822,16 +3872,6 @@
       "locale": "ko"
     },
     {
-      "keyword": "vram24gb",
-      "query": "vram24gb",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 8.0,
-      "landing": "/ko/hardware/24gb-vram-models/",
-      "locale": "ko"
-    },
-    {
       "keyword": "como otimizar ao máximo para usar o qwen 3 coder com 8gb de vram",
       "query": "como otimizar ao máximo para usar o qwen 3 coder com 8gb de vram",
       "clicks": 0,
@@ -3922,6 +3962,26 @@
       "locale": "pt"
     },
     {
+      "keyword": "ollama llama 3 8b memory requirements",
+      "query": "ollama llama 3 8b memory requirements",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 25.0,
+      "landing": "/pt/models/llama3-8b-fp16/",
+      "locale": "pt"
+    },
+    {
+      "keyword": "qwen 14b q4",
+      "query": "qwen 14b q4",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 9.0,
+      "landing": "/pt/models/qwen-14b-q4/",
+      "locale": "pt"
+    },
+    {
       "keyword": "qwen 18b",
       "query": "qwen 18b",
       "clicks": 0,
@@ -3969,6 +4029,26 @@
       "ctr": 0.0,
       "position": 19.0,
       "landing": "/pt/models/qwen25-coder-7b-q5/",
+      "locale": "pt"
+    },
+    {
+      "keyword": "tencent22090",
+      "query": "tencent22090",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 59.0,
+      "landing": "/pt/hardware/verified-3090/",
+      "locale": "pt"
+    },
+    {
+      "keyword": "treinamento llm gpu",
+      "query": "treinamento llm gpu",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 77.0,
+      "landing": "/pt/updates/",
       "locale": "pt"
     },
     {
@@ -4025,9 +4105,9 @@
       "keyword": "vram",
       "query": "vram",
       "clicks": 0,
-      "impressions": 52,
+      "impressions": 63,
       "ctr": 0.0,
-      "position": 7.81,
+      "position": 7.83,
       "landing": "/ru/tools/vram-calculator/",
       "locale": "ru"
     },
@@ -4037,7 +4117,7 @@
       "clicks": 0,
       "impressions": 8,
       "ctr": 0.0,
-      "position": 10.88,
+      "position": 11.88,
       "landing": "/ru/errors/cuda-out-of-memory/",
       "locale": "ru"
     },
@@ -4047,27 +4127,17 @@
       "clicks": 0,
       "impressions": 6,
       "ctr": 0.0,
-      "position": 12.17,
+      "position": 16.5,
       "landing": "/ru/errors/cuda-out-of-memory/",
-      "locale": "ru"
-    },
-    {
-      "keyword": "3090 vram",
-      "query": "3090 vram",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0.0,
-      "position": 8.6,
-      "landing": "/ru/blog/still-the-vram-king-rtx-3090-2026/",
       "locale": "ru"
     },
     {
       "keyword": "cuda error out of memory при майнинге",
       "query": "cuda error out of memory при майнинге",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0.0,
-      "position": 28.0,
+      "position": 27.67,
       "landing": "/ru/blog/cuda-out-of-memory-ollama-fixes-2026/",
       "locale": "ru"
     },
@@ -4099,6 +4169,16 @@
       "ctr": 0.0,
       "position": 9.67,
       "landing": "/ru/models/qwen-18b-q8/",
+      "locale": "ru"
+    },
+    {
+      "keyword": "3090 vram",
+      "query": "3090 vram",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 10.5,
+      "landing": "/ru/blog/still-the-vram-king-rtx-3090-2026/",
       "locale": "ru"
     },
     {
@@ -4219,16 +4299,6 @@
       "ctr": 0.0,
       "position": 3.0,
       "landing": "/ru/models/codegemma-7b-q5/",
-      "locale": "ru"
-    },
-    {
-      "keyword": "cuda error out of memory",
-      "query": "cuda error out of memory",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 22.0,
-      "landing": "/ru/errors/cuda-out-of-memory/",
       "locale": "ru"
     },
     {
@@ -4422,6 +4492,16 @@
       "locale": "ru"
     },
     {
+      "keyword": "а q8?",
+      "query": "а q8?",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 2.0,
+      "landing": "/ru/models/qwen3-14b-q8/",
+      "locale": "ru"
+    },
+    {
       "keyword": "какие есть ограничения?",
       "query": "какие есть ограничения?",
       "clicks": 0,
@@ -4429,6 +4509,16 @@
       "ctr": 0.0,
       "position": 9.0,
       "landing": "/ru/models/qwen3-4b-q8/",
+      "locale": "ru"
+    },
+    {
+      "keyword": "лучшие локальные llm 2026",
+      "query": "лучшие локальные llm 2026",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 26.0,
+      "landing": "/ru/blog/best-local-rag-models-2026/",
       "locale": "ru"
     }
   ]
