@@ -1,83 +1,83 @@
 {
-  "generated_at": "2026-12-28T07:15:39.783217Z",
+  "generated_at": "2026-12-29T07:35:31.330324Z",
   "window_days": 30,
-  "window_start": "2026-11-28T07:15:39.783217Z",
-  "window_end": "2026-12-28T07:15:39.783217Z",
+  "window_start": "2026-11-29T07:35:31.330324Z",
+  "window_end": "2026-12-29T07:35:31.330324Z",
   "sources": {
     "search_console_file": "src/data/search-console-keywords.json",
     "affiliate_events_file": "src/data/affiliate-click-events.json",
     "search_console_window": {
-      "start_date": "2026-11-28",
-      "end_date": "2026-12-25",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-28",
       "days": 28
     },
-    "search_console_updated_at": "2026-12-25T09:11:35Z"
+    "search_console_updated_at": "2026-12-28T09:57:38Z"
   },
   "funnel": {
     "organic_search_clicks": 5,
     "decision_page_clicks": 3,
-    "affiliate_redirect_clicks": 471,
-    "cloud_redirect_clicks": 202,
-    "hardware_redirect_clicks": 269,
+    "affiliate_redirect_clicks": 466,
+    "cloud_redirect_clicks": 199,
+    "hardware_redirect_clicks": 267,
     "search_to_affiliate_pct": null,
     "search_to_cloud_pct": null,
     "affiliate_to_cloud_pct": null,
-    "cloud_share_of_redirects_pct": 42.89
+    "cloud_share_of_redirects_pct": 42.7
   },
   "breakdown": {
     "providers": [
       {
         "provider": "amazon",
-        "clicks": 269,
-        "share_pct": 57.11
+        "clicks": 267,
+        "share_pct": 57.3
       },
       {
         "provider": "runpod",
-        "clicks": 124,
-        "share_pct": 26.33
+        "clicks": 122,
+        "share_pct": 26.18
       },
       {
         "provider": "vast",
-        "clicks": 78,
-        "share_pct": 16.56
+        "clicks": 77,
+        "share_pct": 16.52
       }
     ],
     "routes": [
       {
         "route": "/recommends/rtx-3090-24gb",
-        "clicks": 169,
-        "share_pct": 35.88
+        "clicks": 167,
+        "share_pct": 35.84
       },
       {
         "route": "/go/runpod",
-        "clicks": 124,
-        "share_pct": 26.33
+        "clicks": 122,
+        "share_pct": 26.18
       },
       {
         "route": "/go/vast",
-        "clicks": 78,
-        "share_pct": 16.56
+        "clicks": 77,
+        "share_pct": 16.52
       },
       {
         "route": "/recommends/rtx-4090-24gb",
         "clicks": 42,
-        "share_pct": 8.92
+        "share_pct": 9.01
       },
       {
         "route": "/recommends/atx3-1000w-psu",
         "clicks": 29,
-        "share_pct": 6.16
+        "share_pct": 6.22
       },
       {
         "route": "/recommends/high-airflow-case",
         "clicks": 29,
-        "share_pct": 6.16
+        "share_pct": 6.22
       }
     ],
     "source_pages": [
       {
         "page": "unknown",
-        "clicks": 432
+        "clicks": 427
       },
       {
         "page": "/",
@@ -147,12 +147,12 @@
         "share_pct": 0.0
       },
       {
-        "landing": "/ar/models/qwen-32b-q8/",
+        "landing": "/ar/models/llama33-70b-q8/",
         "clicks": 0,
         "share_pct": 0.0
       },
       {
-        "landing": "/ar/models/zephyr-7b-fp16/",
+        "landing": "/ar/models/qwen-32b-q8/",
         "clicks": 0,
         "share_pct": 0.0
       },
@@ -172,7 +172,12 @@
         "share_pct": 0.0
       },
       {
-        "landing": "/ar/models/llama33-70b-q8/",
+        "landing": "/ar/",
+        "clicks": 0,
+        "share_pct": 0.0
+      },
+      {
+        "landing": "/ar/models/llama3-8b-q4/",
         "clicks": 0,
         "share_pct": 0.0
       },
@@ -192,11 +197,6 @@
         "share_pct": 0.0
       },
       {
-        "landing": "/de/tools/vram-calculator/",
-        "clicks": 0,
-        "share_pct": 0.0
-      },
-      {
         "landing": "/de/hardware/verified-3090/",
         "clicks": 0,
         "share_pct": 0.0
@@ -204,12 +204,12 @@
     ]
   },
   "data_quality": {
-    "search_console_items": 441,
-    "affiliate_event_items_total": 696,
-    "affiliate_event_items_in_window": 471,
+    "search_console_items": 450,
+    "affiliate_event_items_total": 688,
+    "affiliate_event_items_in_window": 466,
     "has_affiliate_event_feed": true,
-    "unattributed_redirects": 432,
-    "excluded_invalid_or_out_of_window_events": 225,
+    "unattributed_redirects": 427,
+    "excluded_invalid_or_out_of_window_events": 222,
     "conversion_rate_status": "unavailable_no_session_attribution",
     "note": "Search Console query/page totals and redirect request counts are separate datasets with different windows. Requests are not unique people or orders; legacy events may include bots and checks. Conversion rates are unavailable without session attribution and provider order reconciliation."
   }
