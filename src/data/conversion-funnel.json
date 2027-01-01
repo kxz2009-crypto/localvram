@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-31T07:07:19.178931Z",
+  "generated_at": "2027-01-01T07:30:28.407259Z",
   "window_days": 30,
-  "window_start": "2026-12-01T07:07:19.178931Z",
-  "window_end": "2026-12-31T07:07:19.178931Z",
+  "window_start": "2026-12-02T07:30:28.407259Z",
+  "window_end": "2027-01-01T07:30:28.407259Z",
   "sources": {
     "search_console_file": "src/data/search-console-keywords.json",
     "affiliate_events_file": "src/data/affiliate-click-events.json",
     "search_console_window": {
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-28",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-31",
       "days": 28
     },
-    "search_console_updated_at": "2026-12-28T09:57:38Z"
+    "search_console_updated_at": "2026-12-31T09:35:38Z"
   },
   "funnel": {
-    "organic_search_clicks": 5,
-    "decision_page_clicks": 3,
-    "affiliate_redirect_clicks": 470,
-    "cloud_redirect_clicks": 206,
+    "organic_search_clicks": 6,
+    "decision_page_clicks": 4,
+    "affiliate_redirect_clicks": 469,
+    "cloud_redirect_clicks": 205,
     "hardware_redirect_clicks": 264,
     "search_to_affiliate_pct": null,
     "search_to_cloud_pct": null,
     "affiliate_to_cloud_pct": null,
-    "cloud_share_of_redirects_pct": 43.83
+    "cloud_share_of_redirects_pct": 43.71
   },
   "breakdown": {
     "providers": [
       {
         "provider": "amazon",
         "clicks": 264,
-        "share_pct": 56.17
+        "share_pct": 56.29
       },
       {
         "provider": "runpod",
         "clicks": 128,
-        "share_pct": 27.23
+        "share_pct": 27.29
       },
       {
         "provider": "vast",
-        "clicks": 78,
-        "share_pct": 16.6
+        "clicks": 77,
+        "share_pct": 16.42
       }
     ],
     "routes": [
       {
         "route": "/recommends/rtx-3090-24gb",
         "clicks": 163,
-        "share_pct": 34.68
+        "share_pct": 34.75
       },
       {
         "route": "/go/runpod",
         "clicks": 128,
-        "share_pct": 27.23
+        "share_pct": 27.29
       },
       {
         "route": "/go/vast",
-        "clicks": 78,
-        "share_pct": 16.6
+        "clicks": 77,
+        "share_pct": 16.42
       },
       {
         "route": "/recommends/rtx-4090-24gb",
         "clicks": 43,
-        "share_pct": 9.15
+        "share_pct": 9.17
       },
       {
         "route": "/recommends/atx3-1000w-psu",
         "clicks": 29,
-        "share_pct": 6.17
+        "share_pct": 6.18
       },
       {
         "route": "/recommends/high-airflow-case",
         "clicks": 29,
-        "share_pct": 6.17
+        "share_pct": 6.18
       }
     ],
     "source_pages": [
       {
         "page": "unknown",
-        "clicks": 431
+        "clicks": 429
       },
       {
         "page": "/",
-        "clicks": 33
+        "clicks": 34
       },
       {
         "page": "/en/affiliate/hardware-upgrade/",
@@ -104,22 +104,27 @@
       {
         "landing": "/en/guides/best-coding-models/",
         "clicks": 2,
-        "share_pct": 40.0
+        "share_pct": 33.33
       },
       {
         "landing": "/ar/models/qwen3-8b-q4/",
         "clicks": 1,
-        "share_pct": 20.0
+        "share_pct": 16.67
+      },
+      {
+        "landing": "/de/models/qwen-14b-q4/",
+        "clicks": 1,
+        "share_pct": 16.67
       },
       {
         "landing": "/en/",
         "clicks": 1,
-        "share_pct": 20.0
+        "share_pct": 16.67
       },
       {
         "landing": "/ru/blog/best-24gb-vram-models-2026/",
         "clicks": 1,
-        "share_pct": 20.0
+        "share_pct": 16.67
       },
       {
         "landing": "/ar/models/qwen-05b-q4/",
@@ -167,6 +172,11 @@
         "share_pct": 0.0
       },
       {
+        "landing": "/ar/models/gemma3-4b-q4/",
+        "clicks": 0,
+        "share_pct": 0.0
+      },
+      {
         "landing": "/ar/models/gemma4-e2b-q8/",
         "clicks": 0,
         "share_pct": 0.0
@@ -190,26 +200,16 @@
         "landing": "/ar/models/qwen3-vl-32b-q8/",
         "clicks": 0,
         "share_pct": 0.0
-      },
-      {
-        "landing": "/ar/tools/vram-calculator/",
-        "clicks": 0,
-        "share_pct": 0.0
-      },
-      {
-        "landing": "/de/hardware/verified-3090/",
-        "clicks": 0,
-        "share_pct": 0.0
       }
     ]
   },
   "data_quality": {
-    "search_console_items": 450,
-    "affiliate_event_items_total": 692,
-    "affiliate_event_items_in_window": 470,
+    "search_console_items": 480,
+    "affiliate_event_items_total": 693,
+    "affiliate_event_items_in_window": 469,
     "has_affiliate_event_feed": true,
-    "unattributed_redirects": 431,
-    "excluded_invalid_or_out_of_window_events": 222,
+    "unattributed_redirects": 429,
+    "excluded_invalid_or_out_of_window_events": 224,
     "conversion_rate_status": "unavailable_no_session_attribution",
     "note": "Search Console query/page totals and redirect request counts are separate datasets with different windows. Requests are not unique people or orders; legacy events may include bots and checks. Conversion rates are unavailable without session attribution and provider order reconciliation."
   }
