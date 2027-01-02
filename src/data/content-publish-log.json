@@ -2,20 +2,52 @@
   "version": "2026.02.26",
   "updated_at": "2026-12-26T06:29:09.756649Z",
   "last_run": {
-    "run_at": "2027-01-01T07:28:50.245646Z",
-    "queue_date": "2027-01-01",
-    "status": "skipped_no_candidates",
-    "skip_reason": "no_eligible_candidates_with_min_publish_0",
-    "candidate_count": 0,
+    "run_at": "2027-01-02T06:57:09.788753Z",
+    "queue_date": "2027-01-02",
+    "status": "skipped_all_filtered",
+    "skip_reason": "all_candidates_skipped_with_min_publish_0",
+    "candidate_count": 2,
     "min_publish": 0,
     "max_publish": 2,
     "published_count": 0,
     "fallback_generated_count": 0,
-    "skipped_count": 0,
+    "skipped_count": 2,
     "published": [],
-    "skipped": []
+    "skipped": [
+      {
+        "draft": "content-queue/2027-01-02/01-de-models-qwen-14b-q4.md",
+        "reason": "similar_slug:en"
+      },
+      {
+        "draft": "content-queue/2027-01-02/02-ru-blog-best-24gb-vram-models-2026.md",
+        "reason": "similar_slug:best-24gb-vram-models-2026"
+      }
+    ]
   },
   "history": [
+    {
+      "run_at": "2027-01-02T06:57:09.788753Z",
+      "queue_date": "2027-01-02",
+      "status": "skipped_all_filtered",
+      "skip_reason": "all_candidates_skipped_with_min_publish_0",
+      "candidate_count": 2,
+      "min_publish": 0,
+      "max_publish": 2,
+      "published_count": 0,
+      "fallback_generated_count": 0,
+      "skipped_count": 2,
+      "published": [],
+      "skipped": [
+        {
+          "draft": "content-queue/2027-01-02/01-de-models-qwen-14b-q4.md",
+          "reason": "similar_slug:en"
+        },
+        {
+          "draft": "content-queue/2027-01-02/02-ru-blog-best-24gb-vram-models-2026.md",
+          "reason": "similar_slug:best-24gb-vram-models-2026"
+        }
+      ]
+    },
     {
       "run_at": "2027-01-01T07:28:50.245646Z",
       "queue_date": "2027-01-01",
@@ -1198,29 +1230,7 @@
         }
       ],
       "skipped": []
-    },
-    {
-      "run_at": "2026-08-31T05:57:19.694102Z",
-      "queue_date": "2026-08-31",
-      "candidate_count": 0,
-      "min_publish": 1,
-      "max_publish": 2,
-      "published_count": 1,
-      "fallback_generated_count": 1,
-      "skipped_count": 0,
-      "published": [
-        {
-          "slug": "daily-local-llm-benchmark-snapshot-2026-08-31",
-          "title": "Today's Local LLM Pick: mistral-small:22b on RTX 3090 (2026)",
-          "topic_key": "daily-benchmark-fallback-2026-08-31-daily-local-llm-benchmark-snapshot-2026-08-31",
-          "score": 120.0,
-          "source_draft": "system:fallback-daily-generator",
-          "out_file": "src/content/blog/daily-local-llm-benchmark-snapshot-2026-08-31.md",
-          "intent": "benchmark"
-        }
-      ],
-      "skipped": []
     }
   ],
-  "last_run_at": "2027-01-01T07:28:50.245646Z"
+  "last_run_at": "2027-01-02T06:57:09.788753Z"
 }

@@ -1,18 +1,87 @@
 {
   "version": "2026.02.26",
-  "updated_at": "2027-01-01T07:28:50.181684Z",
+  "updated_at": "2027-01-02T06:57:09.731239Z",
   "last_run": {
-    "run_at": "2027-01-01T07:28:50.181684Z",
-    "queue_date": "2027-01-01",
-    "reviewed_count": 0,
-    "auto_approved_count": 0,
+    "run_at": "2027-01-02T06:57:09.731239Z",
+    "queue_date": "2027-01-02",
+    "reviewed_count": 2,
+    "auto_approved_count": 2,
     "pending_manual_review_count": 0,
     "rejected_manual_count": 0,
     "high_risk_count": 0,
     "risk_flag_counts": {},
-    "items": []
+    "items": [
+      {
+        "draft": "content-queue/2027-01-02/01-de-models-qwen-14b-q4.md",
+        "slug": "de-models-qwen-14b-q4",
+        "score": 270.0,
+        "status_before": "draft",
+        "status_after": "approved_auto",
+        "word_count": 619,
+        "risk_flags": [],
+        "similarity": {
+          "score": 0.8974,
+          "topic_score": 0.4444,
+          "slug": "en"
+        }
+      },
+      {
+        "draft": "content-queue/2027-01-02/02-ru-blog-best-24gb-vram-models-2026.md",
+        "slug": "ru-blog-best-24gb-vram-models-2026",
+        "score": 150.0,
+        "status_before": "draft",
+        "status_after": "approved_auto",
+        "word_count": 630,
+        "risk_flags": [],
+        "similarity": {
+          "score": 0.8839,
+          "topic_score": 0.1333,
+          "slug": "en"
+        }
+      }
+    ]
   },
   "history": [
+    {
+      "run_at": "2027-01-02T06:57:09.731239Z",
+      "queue_date": "2027-01-02",
+      "reviewed_count": 2,
+      "auto_approved_count": 2,
+      "pending_manual_review_count": 0,
+      "rejected_manual_count": 0,
+      "high_risk_count": 0,
+      "risk_flag_counts": {},
+      "items": [
+        {
+          "draft": "content-queue/2027-01-02/01-de-models-qwen-14b-q4.md",
+          "slug": "de-models-qwen-14b-q4",
+          "score": 270.0,
+          "status_before": "draft",
+          "status_after": "approved_auto",
+          "word_count": 619,
+          "risk_flags": [],
+          "similarity": {
+            "score": 0.8974,
+            "topic_score": 0.4444,
+            "slug": "en"
+          }
+        },
+        {
+          "draft": "content-queue/2027-01-02/02-ru-blog-best-24gb-vram-models-2026.md",
+          "slug": "ru-blog-best-24gb-vram-models-2026",
+          "score": 150.0,
+          "status_before": "draft",
+          "status_after": "approved_auto",
+          "word_count": 630,
+          "risk_flags": [],
+          "similarity": {
+            "score": 0.8839,
+            "topic_score": 0.1333,
+            "slug": "en"
+          }
+        }
+      ]
+    },
     {
       "run_at": "2027-01-01T07:28:50.181684Z",
       "queue_date": "2027-01-01",
@@ -950,17 +1019,6 @@
     {
       "run_at": "2026-09-01T05:30:15.022949Z",
       "queue_date": "2026-09-01",
-      "reviewed_count": 0,
-      "auto_approved_count": 0,
-      "pending_manual_review_count": 0,
-      "rejected_manual_count": 0,
-      "high_risk_count": 0,
-      "risk_flag_counts": {},
-      "items": []
-    },
-    {
-      "run_at": "2026-08-31T05:57:19.615267Z",
-      "queue_date": "2026-08-31",
       "reviewed_count": 0,
       "auto_approved_count": 0,
       "pending_manual_review_count": 0,
