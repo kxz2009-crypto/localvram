@@ -1,8 +1,8 @@
 {
   "version": "2026.02.26",
-  "updated_at": "2027-01-01T07:30:30Z",
+  "updated_at": "2027-01-02T06:58:47Z",
   "target_success_rate": 95.0,
-  "reference_time": "2027-01-01T07:30:30Z",
+  "reference_time": "2027-01-02T06:58:47Z",
   "pipeline_slo_met": true,
   "workflow_keys": [
     "weekly_benchmark",
@@ -17,14 +17,14 @@
       "latest_updated_at": "2026-12-09T15:39:21Z",
       "latest_run_id": "48327396242",
       "latest_run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/48327396242",
-      "current_success_streak": 5,
+      "current_success_streak": 4,
       "last_success_at": "2026-12-09T15:39:21Z",
       "last_failure_at": "",
       "windows": {
         "7": {
           "window_days": 7,
-          "window_start": "2026-12-25T07:30:30Z",
-          "window_end": "2027-01-01T07:30:30Z",
+          "window_start": "2026-12-26T06:58:47Z",
+          "window_end": "2027-01-02T06:58:47Z",
           "total_runs": 0,
           "success_runs": 0,
           "failure_runs": 0,
@@ -42,8 +42,8 @@
         },
         "28": {
           "window_days": 28,
-          "window_start": "2026-12-04T07:30:30Z",
-          "window_end": "2027-01-01T07:30:30Z",
+          "window_start": "2026-12-05T06:58:47Z",
+          "window_end": "2027-01-02T06:58:47Z",
           "total_runs": 1,
           "success_runs": 1,
           "failure_runs": 0,
@@ -65,17 +65,17 @@
       "workflow_key": "daily_content",
       "workflow_name": "Daily Content Agent",
       "latest_conclusion": "success",
-      "latest_updated_at": "2027-01-01T07:30:30Z",
-      "latest_run_id": "53106986233",
-      "latest_run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/53106986233",
-      "current_success_streak": 32,
-      "last_success_at": "2027-01-01T07:30:30Z",
+      "latest_updated_at": "2027-01-02T06:58:47Z",
+      "latest_run_id": "53263075550",
+      "latest_run_url": "https://github.com/kxz2009-crypto/localvram/actions/runs/53263075550",
+      "current_success_streak": 33,
+      "last_success_at": "2027-01-02T06:58:47Z",
       "last_failure_at": "2026-11-29T07:52:11Z",
       "windows": {
         "7": {
           "window_days": 7,
-          "window_start": "2026-12-25T07:30:30Z",
-          "window_end": "2027-01-01T07:30:30Z",
+          "window_start": "2026-12-26T06:58:47Z",
+          "window_end": "2027-01-02T06:58:47Z",
           "total_runs": 7,
           "success_runs": 7,
           "failure_runs": 0,
@@ -93,10 +93,10 @@
         },
         "28": {
           "window_days": 28,
-          "window_start": "2026-12-04T07:30:30Z",
-          "window_end": "2027-01-01T07:30:30Z",
-          "total_runs": 28,
-          "success_runs": 28,
+          "window_start": "2026-12-05T06:58:47Z",
+          "window_end": "2027-01-02T06:58:47Z",
+          "total_runs": 29,
+          "success_runs": 29,
           "failure_runs": 0,
           "success_rate": 100.0,
           "target_success_rate": 95.0,
@@ -125,8 +125,8 @@
       "windows": {
         "7": {
           "window_days": 7,
-          "window_start": "2026-12-25T07:30:30Z",
-          "window_end": "2027-01-01T07:30:30Z",
+          "window_start": "2026-12-26T06:58:47Z",
+          "window_end": "2027-01-02T06:58:47Z",
           "total_runs": 0,
           "success_runs": 0,
           "failure_runs": 0,
@@ -144,8 +144,8 @@
         },
         "28": {
           "window_days": 28,
-          "window_start": "2026-12-04T07:30:30Z",
-          "window_end": "2027-01-01T07:30:30Z",
+          "window_start": "2026-12-05T06:58:47Z",
+          "window_end": "2027-01-02T06:58:47Z",
           "total_runs": 1,
           "success_runs": 1,
           "failure_runs": 0,
@@ -166,8 +166,8 @@
   },
   "weekly_report": {
     "window_days": 7,
-    "window_start": "2026-12-25T07:30:30Z",
-    "window_end": "2027-01-01T07:30:30Z",
+    "window_start": "2026-12-26T06:58:47Z",
+    "window_end": "2027-01-02T06:58:47Z",
     "summary_lines": [
       "Weekly Benchmark: 0/0 (0.0%), top failure=none",
       "Daily Content Agent: 7/7 (100.0%), top failure=none",
@@ -176,8 +176,8 @@
   },
   "failure_recommendations": {
     "window_days": 28,
-    "window_start": "2026-12-04T07:30:30Z",
-    "window_end": "2027-01-01T07:30:30Z",
+    "window_start": "2026-12-05T06:58:47Z",
+    "window_end": "2027-01-02T06:58:47Z",
     "global_top_failures": [],
     "global_excluded_reason_counts": {},
     "workflows_28d": []
